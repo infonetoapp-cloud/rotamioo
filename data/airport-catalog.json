@@ -1,0 +1,342 @@
+{
+  "IST": {
+    "city": "İstanbul",
+    "airport": "İstanbul Havalimanı",
+    "country": "Türkiye",
+    "countryCode": "TR",
+    "region": "Türkiye",
+    "visaFreeForTR": true,
+    "marketingPriority": 2,
+    "weekendFit": 3
+  },
+  "SAW": {
+    "city": "İstanbul",
+    "airport": "Sabiha Gökçen Havalimanı",
+    "country": "Türkiye",
+    "countryCode": "TR",
+    "region": "Türkiye",
+    "visaFreeForTR": true,
+    "marketingPriority": 2,
+    "weekendFit": 3
+  },
+  "ESB": {
+    "city": "Ankara",
+    "airport": "Esenboğa Havalimanı",
+    "country": "Türkiye",
+    "countryCode": "TR",
+    "region": "Türkiye",
+    "visaFreeForTR": true,
+    "marketingPriority": 2,
+    "weekendFit": 3
+  },
+  "ADB": {
+    "city": "İzmir",
+    "airport": "Adnan Menderes Havalimanı",
+    "country": "Türkiye",
+    "countryCode": "TR",
+    "region": "Türkiye",
+    "visaFreeForTR": true,
+    "marketingPriority": 2,
+    "weekendFit": 3
+  },
+  "AYT": {
+    "city": "Antalya",
+    "airport": "Antalya Havalimanı",
+    "country": "Türkiye",
+    "countryCode": "TR",
+    "region": "Türkiye",
+    "visaFreeForTR": true,
+    "marketingPriority": 4,
+    "weekendFit": 5
+  },
+  "ANK": {
+    "city": "Ankara",
+    "airport": "Ankara",
+    "country": "Türkiye",
+    "countryCode": "TR",
+    "region": "Türkiye",
+    "visaFreeForTR": true,
+    "marketingPriority": 2,
+    "weekendFit": 3
+  },
+  "IZM": {
+    "city": "İzmir",
+    "airport": "İzmir",
+    "country": "Türkiye",
+    "countryCode": "TR",
+    "region": "Türkiye",
+    "visaFreeForTR": true,
+    "marketingPriority": 3,
+    "weekendFit": 4
+  },
+  "BJV": {
+    "city": "Bodrum",
+    "airport": "Milas-Bodrum Havalimanı",
+    "country": "Türkiye",
+    "countryCode": "TR",
+    "region": "Türkiye",
+    "visaFreeForTR": true,
+    "marketingPriority": 6,
+    "weekendFit": 7
+  },
+  "KYA": {
+    "city": "Konya",
+    "airport": "Konya Havalimanı",
+    "country": "Türkiye",
+    "countryCode": "TR",
+    "region": "Türkiye",
+    "visaFreeForTR": true,
+    "marketingPriority": 2,
+    "weekendFit": 2
+  },
+  "DNZ": {
+    "city": "Denizli",
+    "airport": "Çardak Havalimanı",
+    "country": "Türkiye",
+    "countryCode": "TR",
+    "region": "Türkiye",
+    "visaFreeForTR": true,
+    "marketingPriority": 2,
+    "weekendFit": 3
+  },
+  "TZX": {
+    "city": "Trabzon",
+    "airport": "Trabzon Havalimanı",
+    "country": "Türkiye",
+    "countryCode": "TR",
+    "region": "Türkiye",
+    "visaFreeForTR": true,
+    "marketingPriority": 4,
+    "weekendFit": 4
+  },
+  "ECN": {
+    "city": "Lefkoşa",
+    "airport": "Ercan Havalimanı",
+    "country": "KKTC",
+    "countryCode": "CY-TR",
+    "region": "Doğu Akdeniz",
+    "visaFreeForTR": true,
+    "marketingPriority": 7,
+    "weekendFit": 7
+  },
+  "SKP": {
+    "city": "Üsküp",
+    "airport": "Üsküp Havalimanı",
+    "country": "Kuzey Makedonya",
+    "countryCode": "MK",
+    "region": "Balkanlar",
+    "visaFreeForTR": true,
+    "marketingPriority": 9,
+    "weekendFit": 9
+  },
+  "TBS": {
+    "city": "Tiflis",
+    "airport": "Tiflis Havalimanı",
+    "country": "Gürcistan",
+    "countryCode": "GE",
+    "region": "Kafkasya",
+    "visaFreeForTR": true,
+    "marketingPriority": 8,
+    "weekendFit": 8
+  },
+  "KUT": {
+    "city": "Kutaisi",
+    "airport": "Kutaisi Havalimanı",
+    "country": "Gürcistan",
+    "countryCode": "GE",
+    "region": "Kafkasya",
+    "visaFreeForTR": true,
+    "marketingPriority": 9,
+    "weekendFit": 8
+  },
+  "SOF": {
+    "city": "Sofya",
+    "airport": "Sofya Havalimanı",
+    "country": "Bulgaristan",
+    "countryCode": "BG",
+    "region": "Balkanlar",
+    "visaFreeForTR": false,
+    "marketingPriority": 6,
+    "weekendFit": 7
+  },
+  "BEG": {
+    "city": "Belgrad",
+    "airport": "Nikola Tesla Havalimanı",
+    "country": "Sırbistan",
+    "countryCode": "RS",
+    "region": "Balkanlar",
+    "visaFreeForTR": true,
+    "marketingPriority": 9,
+    "weekendFit": 9
+  },
+  "TIA": {
+    "city": "Tiran",
+    "airport": "Tiran Havalimanı",
+    "country": "Arnavutluk",
+    "countryCode": "AL",
+    "region": "Balkanlar",
+    "visaFreeForTR": true,
+    "marketingPriority": 9,
+    "weekendFit": 8
+  },
+  "SJJ": {
+    "city": "Saraybosna",
+    "airport": "Saraybosna Havalimanı",
+    "country": "Bosna-Hersek",
+    "countryCode": "BA",
+    "region": "Balkanlar",
+    "visaFreeForTR": true,
+    "marketingPriority": 9,
+    "weekendFit": 8
+  },
+  "ZAG": {
+    "city": "Zagreb",
+    "airport": "Zagreb Havalimanı",
+    "country": "Hırvatistan",
+    "countryCode": "HR",
+    "region": "Balkanlar",
+    "visaFreeForTR": false,
+    "marketingPriority": 7,
+    "weekendFit": 7
+  },
+  "LJU": {
+    "city": "Ljubljana",
+    "airport": "Ljubljana Havalimanı",
+    "country": "Slovenya",
+    "countryCode": "SI",
+    "region": "Orta Avrupa",
+    "visaFreeForTR": false,
+    "marketingPriority": 6,
+    "weekendFit": 6
+  },
+  "EAP": {
+    "city": "Basel",
+    "airport": "Basel EuroAirport",
+    "country": "İsviçre",
+    "countryCode": "CH",
+    "region": "Orta Avrupa",
+    "visaFreeForTR": false,
+    "marketingPriority": 7,
+    "weekendFit": 5
+  },
+  "BSL": {
+    "city": "Basel",
+    "airport": "Basel EuroAirport",
+    "country": "İsviçre",
+    "countryCode": "CH",
+    "region": "Orta Avrupa",
+    "visaFreeForTR": false,
+    "marketingPriority": 7,
+    "weekendFit": 5
+  },
+  "HER": {
+    "city": "Kandiye",
+    "airport": "Heraklion Havalimanı",
+    "country": "Yunanistan",
+    "countryCode": "GR",
+    "region": "Akdeniz",
+    "visaFreeForTR": false,
+    "marketingPriority": 8,
+    "weekendFit": 7
+  },
+  "BRI": {
+    "city": "Bari",
+    "airport": "Bari Havalimanı",
+    "country": "İtalya",
+    "countryCode": "IT",
+    "region": "Akdeniz",
+    "visaFreeForTR": false,
+    "marketingPriority": 8,
+    "weekendFit": 8
+  },
+  "NAP": {
+    "city": "Napoli",
+    "airport": "Napoli Havalimanı",
+    "country": "İtalya",
+    "countryCode": "IT",
+    "region": "Akdeniz",
+    "visaFreeForTR": false,
+    "marketingPriority": 8,
+    "weekendFit": 8
+  },
+  "MXP": {
+    "city": "Milano",
+    "airport": "Malpensa Havalimanı",
+    "country": "İtalya",
+    "countryCode": "IT",
+    "region": "Batı Avrupa",
+    "visaFreeForTR": false,
+    "marketingPriority": 7,
+    "weekendFit": 6
+  },
+  "CGN": {
+    "city": "Köln",
+    "airport": "Köln Bonn Havalimanı",
+    "country": "Almanya",
+    "countryCode": "DE",
+    "region": "Batı Avrupa",
+    "visaFreeForTR": false,
+    "marketingPriority": 5,
+    "weekendFit": 4
+  },
+  "CAI": {
+    "city": "Kahire",
+    "airport": "Kahire Havalimanı",
+    "country": "Mısır",
+    "countryCode": "EG",
+    "region": "Kuzey Afrika",
+    "visaFreeForTR": false,
+    "marketingPriority": 7,
+    "weekendFit": 5
+  },
+  "DMM": {
+    "city": "Dammam",
+    "airport": "Kral Fahd Havalimanı",
+    "country": "Suudi Arabistan",
+    "countryCode": "SA",
+    "region": "Körfez",
+    "visaFreeForTR": false,
+    "marketingPriority": 5,
+    "weekendFit": 3
+  },
+  "RIX": {
+    "city": "Riga",
+    "airport": "Riga Havalimanı",
+    "country": "Letonya",
+    "countryCode": "LV",
+    "region": "Kuzey Avrupa",
+    "visaFreeForTR": false,
+    "marketingPriority": 6,
+    "weekendFit": 5
+  },
+  "DYU": {
+    "city": "Duşanbe",
+    "airport": "Duşanbe Havalimanı",
+    "country": "Tacikistan",
+    "countryCode": "TJ",
+    "region": "Orta Asya",
+    "visaFreeForTR": false,
+    "marketingPriority": 4,
+    "weekendFit": 2
+  },
+  "RMO": {
+    "city": "Kişinev",
+    "airport": "Kişinev Havalimanı",
+    "country": "Moldova",
+    "countryCode": "MD",
+    "region": "Doğu Avrupa",
+    "visaFreeForTR": true,
+    "marketingPriority": 7,
+    "weekendFit": 7
+  },
+  "PRN": {
+    "city": "Priştine",
+    "airport": "Priştine Havalimanı",
+    "country": "Kosova",
+    "countryCode": "XK",
+    "region": "Balkanlar",
+    "visaFreeForTR": true,
+    "marketingPriority": 8,
+    "weekendFit": 8
+  }
+}

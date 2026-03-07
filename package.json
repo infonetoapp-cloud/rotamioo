@@ -6,9 +6,19 @@
     "dev": "next dev",
     "build": "next build",
     "start": "next start",
-    "lint": "eslint"
+    "lint": "eslint",
+    "assets:sync:cities": "node --env-file=.env.local scripts/sync-pexels-city-images.mjs",
+    "r2:setup": "node --env-file=.env.local scripts/setup-r2-assets.mjs",
+    "r2:upload:images": "node --env-file=.env.local scripts/upload-r2-images.mjs",
+    "data:build:airports": "node scripts/build-airport-search-catalog.mjs",
+    "db:migrate": "node --env-file=.env.local scripts/migrate.mjs",
+    "db:summary": "node --env-file=.env.local scripts/db-summary.mjs",
+    "worker:ingest": "node --env-file=.env.local scripts/ingest-travelpayouts.mjs",
+    "assets:normalize:cities": "node scripts/normalize-city-image-manifest.mjs"
   },
   "dependencies": {
+    "@neondatabase/serverless": "^1.0.2",
+    "@upstash/redis": "^1.36.3",
     "next": "16.1.6",
     "react": "19.2.3",
     "react-dom": "19.2.3"

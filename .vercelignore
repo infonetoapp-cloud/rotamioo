@@ -1,0 +1,6 @@
+public/images/cities/**
+!public/images/cities/manifest.json
+
+public/images/hero/**
+!public/images/hero/manifest.json
+!public/images/hero/.gitkeep

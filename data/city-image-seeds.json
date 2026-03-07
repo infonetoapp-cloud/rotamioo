@@ -1,0 +1,560 @@
+[
+  {
+    "slug": "istanbul",
+    "city": "Istanbul",
+    "country": "Turkey",
+    "queries": {
+      "wide": "Istanbul skyline Bosphorus",
+      "card": "Istanbul street travel"
+    }
+  },
+  {
+    "slug": "ankara",
+    "city": "Ankara",
+    "country": "Turkey",
+    "queries": {
+      "wide": "Ankara skyline Turkey",
+      "card": "Ankara city street"
+    }
+  },
+  {
+    "slug": "izmir",
+    "city": "Izmir",
+    "country": "Turkey",
+    "queries": {
+      "wide": "Izmir seafront Turkey",
+      "card": "Izmir street travel"
+    }
+  },
+  {
+    "slug": "antalya",
+    "city": "Antalya",
+    "country": "Turkey",
+    "queries": {
+      "wide": "Antalya coast Turkey",
+      "card": "Antalya old town"
+    }
+  },
+  {
+    "slug": "paris",
+    "city": "Paris",
+    "country": "France",
+    "queries": {
+      "wide": "Paris skyline France",
+      "card": "Paris street cafe"
+    }
+  },
+  {
+    "slug": "rome",
+    "city": "Rome",
+    "country": "Italy",
+    "queries": {
+      "wide": "Rome skyline Italy",
+      "card": "Rome old town street"
+    }
+  },
+  {
+    "slug": "milan",
+    "city": "Milan",
+    "country": "Italy",
+    "queries": {
+      "wide": "Milan skyline Italy",
+      "card": "Milan street travel"
+    }
+  },
+  {
+    "slug": "naples",
+    "city": "Naples",
+    "country": "Italy",
+    "queries": {
+      "wide": "Naples waterfront Italy",
+      "card": "Naples old town"
+    }
+  },
+  {
+    "slug": "palermo",
+    "city": "Palermo",
+    "country": "Italy",
+    "queries": {
+      "wide": "Palermo waterfront Italy",
+      "card": "Palermo old town"
+    }
+  },
+  {
+    "slug": "venice",
+    "city": "Venice",
+    "country": "Italy",
+    "queries": {
+      "wide": "Venice canal skyline",
+      "card": "Venice street canal"
+    }
+  },
+  {
+    "slug": "london",
+    "city": "London",
+    "country": "United Kingdom",
+    "queries": {
+      "wide": "London skyline Thames",
+      "card": "London street travel"
+    }
+  },
+  {
+    "slug": "manchester",
+    "city": "Manchester",
+    "country": "United Kingdom",
+    "queries": {
+      "wide": "Manchester skyline UK",
+      "card": "Manchester street city"
+    }
+  },
+  {
+    "slug": "edinburgh",
+    "city": "Edinburgh",
+    "country": "United Kingdom",
+    "queries": {
+      "wide": "Edinburgh skyline Scotland",
+      "card": "Edinburgh old town"
+    }
+  },
+  {
+    "slug": "barcelona",
+    "city": "Barcelona",
+    "country": "Spain",
+    "queries": {
+      "wide": "Barcelona city skyline",
+      "card": "Barcelona street Spain"
+    }
+  },
+  {
+    "slug": "madrid",
+    "city": "Madrid",
+    "country": "Spain",
+    "queries": {
+      "wide": "Madrid skyline Spain",
+      "card": "Madrid street city"
+    }
+  },
+  {
+    "slug": "valencia",
+    "city": "Valencia",
+    "country": "Spain",
+    "queries": {
+      "wide": "Valencia skyline Spain",
+      "card": "Valencia old town"
+    }
+  },
+  {
+    "slug": "lisbon",
+    "city": "Lisbon",
+    "country": "Portugal",
+    "queries": {
+      "wide": "Lisbon skyline Portugal",
+      "card": "Lisbon street tram"
+    }
+  },
+  {
+    "slug": "porto",
+    "city": "Porto",
+    "country": "Portugal",
+    "queries": {
+      "wide": "Porto riverfront Portugal",
+      "card": "Porto old town"
+    }
+  },
+  {
+    "slug": "berlin",
+    "city": "Berlin",
+    "country": "Germany",
+    "queries": {
+      "wide": "Berlin skyline Germany",
+      "card": "Berlin street city"
+    }
+  },
+  {
+    "slug": "munich",
+    "city": "Munich",
+    "country": "Germany",
+    "queries": {
+      "wide": "Munich skyline Germany",
+      "card": "Munich old town"
+    }
+  },
+  {
+    "slug": "hamburg",
+    "city": "Hamburg",
+    "country": "Germany",
+    "queries": {
+      "wide": "Hamburg skyline Germany",
+      "card": "Hamburg waterfront city"
+    }
+  },
+  {
+    "slug": "cologne",
+    "city": "Cologne",
+    "country": "Germany",
+    "queries": {
+      "wide": "Cologne skyline Germany",
+      "card": "Cologne old town"
+    }
+  },
+  {
+    "slug": "frankfurt",
+    "city": "Frankfurt",
+    "country": "Germany",
+    "queries": {
+      "wide": "Frankfurt skyline Germany",
+      "card": "Frankfurt downtown"
+    }
+  },
+  {
+    "slug": "amsterdam",
+    "city": "Amsterdam",
+    "country": "Netherlands",
+    "queries": {
+      "wide": "Amsterdam canal Netherlands",
+      "card": "Amsterdam street bike canal"
+    }
+  },
+  {
+    "slug": "brussels",
+    "city": "Brussels",
+    "country": "Belgium",
+    "queries": {
+      "wide": "Brussels skyline Belgium",
+      "card": "Brussels old town"
+    }
+  },
+  {
+    "slug": "vienna",
+    "city": "Vienna",
+    "country": "Austria",
+    "queries": {
+      "wide": "Vienna skyline Austria",
+      "card": "Vienna street city"
+    }
+  },
+  {
+    "slug": "prague",
+    "city": "Prague",
+    "country": "Czech Republic",
+    "queries": {
+      "wide": "Prague skyline Czech Republic",
+      "card": "Prague old town"
+    }
+  },
+  {
+    "slug": "budapest",
+    "city": "Budapest",
+    "country": "Hungary",
+    "queries": {
+      "wide": "Budapest skyline Hungary",
+      "card": "Budapest city street"
+    }
+  },
+  {
+    "slug": "warsaw",
+    "city": "Warsaw",
+    "country": "Poland",
+    "queries": {
+      "wide": "Warsaw skyline Poland",
+      "card": "Warsaw street city"
+    }
+  },
+  {
+    "slug": "krakow",
+    "city": "Krakow",
+    "country": "Poland",
+    "queries": {
+      "wide": "Krakow skyline Poland",
+      "card": "Krakow old town"
+    }
+  },
+  {
+    "slug": "athens",
+    "city": "Athens",
+    "country": "Greece",
+    "queries": {
+      "wide": "Athens skyline Greece",
+      "card": "Athens old town"
+    }
+  },
+  {
+    "slug": "thessaloniki",
+    "city": "Thessaloniki",
+    "country": "Greece",
+    "queries": {
+      "wide": "Thessaloniki waterfront Greece",
+      "card": "Thessaloniki street city"
+    }
+  },
+  {
+    "slug": "dubai",
+    "city": "Dubai",
+    "country": "United Arab Emirates",
+    "queries": {
+      "wide": "Dubai skyline UAE",
+      "card": "Dubai downtown city"
+    }
+  },
+  {
+    "slug": "abu-dhabi",
+    "city": "Abu Dhabi",
+    "country": "United Arab Emirates",
+    "queries": {
+      "wide": "Abu Dhabi skyline UAE",
+      "card": "Abu Dhabi city travel"
+    }
+  },
+  {
+    "slug": "doha",
+    "city": "Doha",
+    "country": "Qatar",
+    "queries": {
+      "wide": "Doha skyline Qatar",
+      "card": "Doha waterfront city"
+    }
+  },
+  {
+    "slug": "baku",
+    "city": "Baku",
+    "country": "Azerbaijan",
+    "queries": {
+      "wide": "Baku skyline Azerbaijan",
+      "card": "Baku old city"
+    }
+  },
+  {
+    "slug": "tbilisi",
+    "city": "Tbilisi",
+    "country": "Georgia",
+    "queries": {
+      "wide": "Tbilisi skyline Georgia",
+      "card": "Tbilisi old town"
+    }
+  },
+  {
+    "slug": "batumi",
+    "city": "Batumi",
+    "country": "Georgia",
+    "queries": {
+      "wide": "Batumi skyline Georgia",
+      "card": "Batumi boulevard city"
+    }
+  },
+  {
+    "slug": "belgrade",
+    "city": "Belgrade",
+    "country": "Serbia",
+    "queries": {
+      "wide": "Belgrade skyline Serbia",
+      "card": "Belgrade street city"
+    }
+  },
+  {
+    "slug": "skopje",
+    "city": "Skopje",
+    "country": "North Macedonia",
+    "queries": {
+      "wide": "Skopje city North Macedonia",
+      "card": "Skopje old bazaar"
+    }
+  },
+  {
+    "slug": "bari",
+    "city": "Bari",
+    "country": "Italy",
+    "queries": {
+      "wide": "Bari seafront Italy",
+      "card": "Bari old town Italy"
+    }
+  },
+  {
+    "slug": "sofia",
+    "city": "Sofia",
+    "country": "Bulgaria",
+    "queries": {
+      "wide": "Sofia skyline Bulgaria",
+      "card": "Sofia street city"
+    }
+  },
+  {
+    "slug": "bucharest",
+    "city": "Bucharest",
+    "country": "Romania",
+    "queries": {
+      "wide": "Bucharest skyline Romania",
+      "card": "Bucharest street city"
+    }
+  },
+  {
+    "slug": "cluj-napoca",
+    "city": "Cluj-Napoca",
+    "country": "Romania",
+    "queries": {
+      "wide": "Cluj-Napoca Romania city",
+      "card": "Cluj-Napoca old town"
+    }
+  },
+  {
+    "slug": "kutaisi",
+    "city": "Kutaisi",
+    "country": "Georgia",
+    "queries": {
+      "wide": "Kutaisi Georgia city",
+      "card": "Kutaisi old town"
+    }
+  },
+  {
+    "slug": "zagreb",
+    "city": "Zagreb",
+    "country": "Croatia",
+    "queries": {
+      "wide": "Zagreb skyline Croatia",
+      "card": "Zagreb street city"
+    }
+  },
+  {
+    "slug": "split",
+    "city": "Split",
+    "country": "Croatia",
+    "queries": {
+      "wide": "Split waterfront Croatia",
+      "card": "Split old town"
+    }
+  },
+  {
+    "slug": "dubrovnik",
+    "city": "Dubrovnik",
+    "country": "Croatia",
+    "queries": {
+      "wide": "Dubrovnik Croatia skyline",
+      "card": "Dubrovnik old town"
+    }
+  },
+  {
+    "slug": "sarajevo",
+    "city": "Sarajevo",
+    "country": "Bosnia and Herzegovina",
+    "queries": {
+      "wide": "Sarajevo skyline Bosnia",
+      "card": "Sarajevo old town"
+    }
+  },
+  {
+    "slug": "tirana",
+    "city": "Tirana",
+    "country": "Albania",
+    "queries": {
+      "wide": "Tirana skyline Albania",
+      "card": "Tirana street city"
+    }
+  },
+  {
+    "slug": "podgorica",
+    "city": "Podgorica",
+    "country": "Montenegro",
+    "queries": {
+      "wide": "Podgorica Montenegro city",
+      "card": "Podgorica street city"
+    }
+  },
+  {
+    "slug": "new-york",
+    "city": "New York",
+    "country": "United States",
+    "queries": {
+      "wide": "New York skyline Manhattan",
+      "card": "New York street city"
+    }
+  },
+  {
+    "slug": "los-angeles",
+    "city": "Los Angeles",
+    "country": "United States",
+    "queries": {
+      "wide": "Los Angeles skyline California",
+      "card": "Los Angeles downtown"
+    }
+  },
+  {
+    "slug": "miami",
+    "city": "Miami",
+    "country": "United States",
+    "queries": {
+      "wide": "Miami skyline Florida",
+      "card": "Miami beach city"
+    }
+  },
+  {
+    "slug": "toronto",
+    "city": "Toronto",
+    "country": "Canada",
+    "queries": {
+      "wide": "Toronto skyline Canada",
+      "card": "Toronto street city"
+    }
+  },
+  {
+    "slug": "montreal",
+    "city": "Montreal",
+    "country": "Canada",
+    "queries": {
+      "wide": "Montreal skyline Canada",
+      "card": "Montreal old town"
+    }
+  },
+  {
+    "slug": "tokyo",
+    "city": "Tokyo",
+    "country": "Japan",
+    "queries": {
+      "wide": "Tokyo skyline Japan",
+      "card": "Tokyo street travel"
+    }
+  },
+  {
+    "slug": "osaka",
+    "city": "Osaka",
+    "country": "Japan",
+    "queries": {
+      "wide": "Osaka skyline Japan",
+      "card": "Osaka street city"
+    }
+  },
+  {
+    "slug": "seoul",
+    "city": "Seoul",
+    "country": "South Korea",
+    "queries": {
+      "wide": "Seoul skyline South Korea",
+      "card": "Seoul street city"
+    }
+  },
+  {
+    "slug": "bangkok",
+    "city": "Bangkok",
+    "country": "Thailand",
+    "queries": {
+      "wide": "Bangkok skyline Thailand",
+      "card": "Bangkok street market city"
+    }
+  },
+  {
+    "slug": "singapore",
+    "city": "Singapore",
+    "country": "Singapore",
+    "queries": {
+      "wide": "Singapore skyline Marina Bay",
+      "card": "Singapore street city"
+    }
+  },
+  {
+    "slug": "kuala-lumpur",
+    "city": "Kuala Lumpur",
+    "country": "Malaysia",
+    "queries": {
+      "wide": "Kuala Lumpur skyline Malaysia",
+      "card": "Kuala Lumpur street city"
+    }
+  }
+]
