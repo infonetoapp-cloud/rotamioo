@@ -1,4 +1,4 @@
-"use client";
+﻿"use client";
 
 import { useEffect, useMemo, useRef, useState, type KeyboardEvent } from "react";
 import type { AirportSearchPlace } from "@/lib/airport-catalog";
@@ -33,8 +33,7 @@ export function OriginRadarForm({
   const [isFocused, setIsFocused] = useState(false);
   const [isLoading, setIsLoading] = useState(false);
   const [activeIndex, setActiveIndex] = useState(0);
-  const [suggestions, setSuggestions] =
-    useState<AirportSearchPlace[]>(initialSuggestions);
+  const [suggestions, setSuggestions] = useState<AirportSearchPlace[]>(initialSuggestions);
   const [exampleIndex, setExampleIndex] = useState(0);
   const [typedLength, setTypedLength] = useState(0);
   const [isDeleting, setIsDeleting] = useState(false);
@@ -112,12 +111,9 @@ export function OriginRadarForm({
       setIsLoading(true);
 
       try {
-        const response = await fetch(
-          `/api/origin-search?q=${encodeURIComponent(value)}&limit=8`,
-          {
-            signal: controller.signal,
-          },
-        );
+        const response = await fetch(`/api/origin-search?q=${encodeURIComponent(value)}&limit=8`, {
+          signal: controller.signal,
+        });
 
         if (!response.ok) {
           throw new Error("search failed");
@@ -190,9 +186,7 @@ export function OriginRadarForm({
 
     if (event.key === "ArrowUp") {
       event.preventDefault();
-      setActiveIndex((current) =>
-        current === 0 ? suggestions.length - 1 : current - 1,
-      );
+      setActiveIndex((current) => (current === 0 ? suggestions.length - 1 : current - 1));
     }
 
     if (event.key === "Enter") {
@@ -222,6 +216,7 @@ export function OriginRadarForm({
             className="w-full rounded-full border border-white/75 bg-[rgba(255,255,255,0.95)] px-8 py-5 text-[1.08rem] text-[var(--ink)] shadow-[0_22px_70px_rgba(7,12,18,0.14)] outline-none transition duration-200 placeholder:text-[rgba(20,32,43,0.38)] focus:border-white focus:bg-white focus:shadow-[0_28px_90px_rgba(7,12,18,0.2)]"
             id="origin-radar-input"
             placeholder={animatedPlaceholder}
+            spellCheck={false}
             type="text"
             value={value}
             onBlur={() => setIsFocused(false)}
@@ -257,9 +252,7 @@ export function OriginRadarForm({
                       onClick={() => commit(option)}
                     >
                       <span className="min-w-0">
-                        <span className="block truncate text-base font-medium">
-                          {option.airport}
-                        </span>
+                        <span className="block truncate text-base font-medium">{option.airport}</span>
                         <span className="mt-1 block truncate text-sm text-[var(--muted)]">
                           {option.city}, {option.country}
                         </span>

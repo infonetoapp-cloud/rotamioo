@@ -2,8 +2,9 @@ import { existsSync, readdirSync } from "node:fs";
 import path from "node:path";
 import cityManifestJson from "@/../public/images/cities/manifest.json";
 import heroManifestJson from "@/../public/images/hero/manifest.json";
+import cityImageQualityJson from "@/../data/city-image-quality.json";
 import {
-  getAirportCatalogEntry,
+  getDisplayPlaceName,
   getRouteThemeTags,
 } from "@/lib/airport-catalog";
 import { assetUrl } from "@/lib/site";
@@ -52,13 +53,37 @@ interface HeroImageManifest {
   spotlight?: string[];
 }
 
+interface CityImageQualityEntry {
+  aspectScore: number;
+  blacklisted: boolean;
+  cityMatchScore: number;
+  fileSizeBytes: number;
+  fileSizeScore: number;
+  foreignCityRisk: number;
+  genericStockRisk: number;
+  preferred: boolean;
+  qualityScore: number;
+  title: string;
+  travelQualityScore: number;
+  usable: boolean;
+  variant: CityImageVariant;
+}
+
+interface CityImageQualityManifest {
+  generatedAt: string;
+  images: Record<string, CityImageQualityEntry>;
+  note: string;
+}
+
 export interface ResolvedCityImage extends CityImageItem {
   src: string;
 }
 
 const manifest = cityManifestJson as CityImageManifest;
 const heroManifest = heroManifestJson as HeroImageManifest;
+const qualityManifest = cityImageQualityJson as CityImageQualityManifest;
 const cityMap = new Map(manifest.cities.map((entry) => [entry.slug, entry]));
+const imageQualityMap = qualityManifest.images ?? {};
 const themeKeywordMap: Record<ImageTheme, string[]> = {
   architecture: [
     "architecture",
@@ -176,9 +201,11 @@ const variantThemeBias: Record<CityImageVariant, ImageTheme[]> = {
 const airportOverrides: Record<string, string> = {
   ANK: "ankara",
   ADB: "izmir",
+  ARN: "stockholm",
   AYT: "antalya",
   ATH: "athens",
   AUH: "abu-dhabi",
+  BLL: "billund",
   BCN: "barcelona",
   BEG: "belgrade",
   BER: "berlin",
@@ -187,30 +214,51 @@ const airportOverrides: Record<string, string> = {
   BRU: "brussels",
   BUD: "budapest",
   BUH: "bucharest",
+  BGY: "milan",
+  BVA: "paris",
+  CAI: "cairo",
+  CRL: "brussels",
   CLJ: "cluj-napoca",
   CGN: "cologne",
   CDG: "paris",
+  CPH: "copenhagen",
   CIA: "rome",
   DBV: "dubrovnik",
+  DNZ: "denizli",
+  DMM: "dammam",
   DOH: "doha",
   DXB: "dubai",
   DWC: "dubai",
+  DYU: "dushanbe",
+  ECN: "nicosia",
   EDI: "edinburgh",
+  EWR: "new-york",
   ESB: "ankara",
   FCO: "rome",
   FRA: "frankfurt",
+  GOT: "goteborg",
   GYD: "baku",
   HAM: "hamburg",
+  HEL: "helsinki",
+  HER: "heraklion",
+  HND: "tokyo",
   ICN: "seoul",
   IZM: "izmir",
   IST: "istanbul",
+  ITM: "osaka",
   JFK: "new-york",
   KIX: "osaka",
   KUL: "kuala-lumpur",
   KUT: "kutaisi",
+  LBG: "paris",
   LAX: "los-angeles",
+  LGA: "new-york",
   LIS: "lisbon",
   LON: "london",
+  LJU: "ljubljana",
+  LIN: "milan",
+  LTN: "london",
+  MLA: "valletta",
   MAD: "madrid",
   MAN: "manchester",
   MIA: "miami",
@@ -220,24 +268,40 @@ const airportOverrides: Record<string, string> = {
   NAP: "naples",
   NYC: "new-york",
   OSA: "osaka",
+  OSL: "oslo",
   ORY: "paris",
   PAR: "paris",
   PMO: "palermo",
+  PRN: "pristina",
   PRG: "prague",
   ROM: "rome",
+  RIX: "riga",
+  RMO: "chisinau",
+  RUH: "riyadh",
   SEL: "seoul",
   SAW: "istanbul",
+  SAO: "sao",
+  SEN: "london",
   SIN: "singapore",
+  SJJ: "sarajevo",
   SKP: "skopje",
   SOF: "sofia",
   SPU: "split",
+  STN: "london",
+  STO: "stockholm",
   SKG: "thessaloniki",
+  SWF: "new-york",
   TBS: "tbilisi",
   TIA: "tirana",
+  TSF: "venice",
+  NRT: "tokyo",
   TYO: "tokyo",
+  URA: "uralsk",
   VLC: "valencia",
+  VCE: "venice",
   VIE: "vienna",
   WAW: "warsaw",
+  YVR: "vancouver",
   YTO: "toronto",
   YUL: "montreal",
   YYZ: "toronto",
@@ -255,6 +319,7 @@ const slugAliases: Record<string, string> = {
   baku: "baku",
   bangkok: "bangkok",
   bari: "bari",
+  cairo: "cairo",
   barcelona: "barcelona",
   belgrad: "belgrade",
   belgrade: "belgrade",
@@ -263,34 +328,59 @@ const slugAliases: Record<string, string> = {
   bruksel: "brussels",
   bucharest: "bucharest",
   budapest: "budapest",
+  chisinau: "chisinau",
   cluj: "cluj-napoca",
   "cluj-napoca": "cluj-napoca",
   cologne: "cologne",
+  copenhagen: "copenhagen",
+  dammam: "dammam",
+  denizli: "denizli",
   doha: "doha",
   dubrovnik: "dubrovnik",
   dubai: "dubai",
+  dusanbe: "dushanbe",
+  dushanbe: "dushanbe",
   edinburgh: "edinburgh",
   frankfurt: "frankfurt",
+  goteborg: "goteborg",
+  gothenburg: "goteborg",
   hamburg: "hamburg",
+  helsinki: "helsinki",
+  heraklion: "heraklion",
   istanbul: "istanbul",
   izmir: "izmir",
+  jeddah: "jeddah",
+  kahire: "cairo",
+  kandiye: "heraklion",
+  kisinev: "chisinau",
+  "london-essex": "london",
+  "southend-on-sea-essex": "london",
+  "luton-luton": "london",
   kutaisi: "kutaisi",
   "kuala-lumpur": "kuala-lumpur",
   kualalumpur: "kuala-lumpur",
-  lefkosa: "tbilisi",
+  lefkosa: "nicosia",
+  lefkosia: "nicosia",
+  ljubljana: "ljubljana",
   lisbon: "lisbon",
   lizbon: "lisbon",
   london: "london",
   "los-angeles": "los-angeles",
   losangeles: "los-angeles",
+  koln: "cologne",
   madrid: "madrid",
   manchester: "manchester",
   miami: "miami",
   milan: "milan",
+  milano: "milan",
+  segrate: "milan",
   montreal: "montreal",
   munich: "munich",
   naples: "naples",
+  napoli: "naples",
+  nicosia: "nicosia",
   "new-york": "new-york",
+  newburgh: "new-york",
   newyork: "new-york",
   osaka: "osaka",
   paris: "paris",
@@ -298,25 +388,40 @@ const slugAliases: Record<string, string> = {
   podgorica: "podgorica",
   porto: "porto",
   prague: "prague",
+  pristine: "pristina",
+  pristina: "pristina",
+  riga: "riga",
+  riyadh: "riyadh",
   roma: "rome",
   rome: "rome",
+  sao: "sao",
+  "sao-paulo": "sao",
+  saraybosna: "sarajevo",
   sarajevo: "sarajevo",
   seoul: "seoul",
   singapore: "singapore",
   skopje: "skopje",
   sofia: "sofia",
   sofya: "sofia",
+  stockholm: "stockholm",
   split: "split",
   thessaloniki: "thessaloniki",
   tbilisi: "tbilisi",
   tiflis: "tbilisi",
   tirana: "tirana",
+  tiran: "tirana",
   tokyo: "tokyo",
   toronto: "toronto",
   uskup: "skopje",
   valencia: "valencia",
+  valletta: "valletta",
+  venezia: "venice",
+  venedik: "venice",
   venice: "venice",
   vienna: "vienna",
+  uralsk: "uralsk",
+  oral: "uralsk",
+  vancouver: "vancouver",
   warsaw: "warsaw",
   zagreb: "zagreb",
 };
@@ -342,12 +447,7 @@ function normalizeSlug(value: string) {
   return value
     .trim()
     .toLowerCase()
-    .replace(/[çÇ]/g, "c")
-    .replace(/[ğĞ]/g, "g")
-    .replace(/[ıİ]/g, "i")
-    .replace(/[öÖ]/g, "o")
-    .replace(/[şŞ]/g, "s")
-    .replace(/[üÜ]/g, "u")
+    .replace(/\s*\([^)]*\)/g, "")
     .normalize("NFD")
     .replace(/[\u0300-\u036f]/g, "")
     .replace(/[^a-z0-9]+/g, "-")
@@ -357,24 +457,6 @@ function normalizeSlug(value: string) {
 function resolveSlug(input: string) {
   const normalized = normalizeSlug(input);
   return slugAliases[normalized] ?? normalized;
-}
-
-function resolveFallbackSlug(code: string) {
-  const destination = getAirportCatalogEntry(code);
-
-  if (destination?.countryCode === "TR") {
-    return "istanbul";
-  }
-
-  if (destination?.visaFreeForTR) {
-    return "tbilisi";
-  }
-
-  if (destination?.region.toLowerCase().includes("avrupa")) {
-    return "rome";
-  }
-
-  return "paris";
 }
 
 function readPublicImage(candidate: string) {
@@ -416,6 +498,10 @@ function toResolvedImage(item: CityImageItem): ResolvedCityImage {
     ...item,
     src: assetUrl(item.file),
   };
+}
+
+function getImageQuality(item: CityImageItem) {
+  return imageQualityMap[item.file] ?? null;
 }
 
 function hashContextKey(value: string) {
@@ -506,11 +592,13 @@ function getPreferredThemes(
 }
 
 function scoreImageAgainstThemes(
+  item: CityImageItem,
   itemThemes: ImageTheme[],
   preferredThemes: ImageTheme[],
   index: number,
 ) {
   const themeSet = new Set(itemThemes);
+  const quality = getImageQuality(item);
   let score = 0;
 
   for (const [preferredIndex, theme] of preferredThemes.entries()) {
@@ -523,6 +611,20 @@ function scoreImageAgainstThemes(
     score -= 2;
   }
 
+  score += quality?.qualityScore ? quality.qualityScore * 0.8 : 0;
+
+  if (quality?.preferred) {
+    score += 28;
+  }
+
+  if (quality?.genericStockRisk) {
+    score -= quality.genericStockRisk * 0.15;
+  }
+
+  if (quality?.foreignCityRisk) {
+    score -= quality.foreignCityRisk * 0.45;
+  }
+
   return score - index * 0.15;
 }
 
@@ -532,13 +634,30 @@ export function getCityImageBySlug(
   index = 0,
 ) {
   const entry = resolveCityEntry(slug);
-  const items = entry?.variants[variant] ?? [];
+  const variantItems = entry?.variants[variant] ?? [];
+  const nonBlacklistedItems = variantItems.filter(
+    (item) => !getImageQuality(item)?.blacklisted,
+  );
+  const usableItems = nonBlacklistedItems.filter(
+    (item) => getImageQuality(item)?.usable ?? true,
+  );
+  const items =
+    usableItems.length ? usableItems : nonBlacklistedItems.length ? nonBlacklistedItems : variantItems;
 
   if (!items.length) {
     return null;
   }
 
-  return toResolvedImage(items[index % items.length] ?? items[0]);
+  const sortedItems = [...items].sort((left, right) => {
+    const leftScore = getImageQuality(left)?.qualityScore ?? 0;
+    const rightScore = getImageQuality(right)?.qualityScore ?? 0;
+    const leftPreferred = getImageQuality(left)?.preferred ? 1 : 0;
+    const rightPreferred = getImageQuality(right)?.preferred ? 1 : 0;
+
+    return rightPreferred - leftPreferred || rightScore - leftScore;
+  });
+
+  return toResolvedImage(sortedItems[index % sortedItems.length] ?? sortedItems[0]);
 }
 
 export function getCityImageForContext(
@@ -548,7 +667,15 @@ export function getCityImageForContext(
   preferredThemes: ImageTheme[] = [],
 ) {
   const entry = resolveCityEntry(slug);
-  const items = entry?.variants[variant] ?? [];
+  const variantItems = entry?.variants[variant] ?? [];
+  const nonBlacklistedItems = variantItems.filter(
+    (item) => !getImageQuality(item)?.blacklisted,
+  );
+  const usableItems = nonBlacklistedItems.filter(
+    (item) => getImageQuality(item)?.usable ?? true,
+  );
+  const items =
+    usableItems.length ? usableItems : nonBlacklistedItems.length ? nonBlacklistedItems : variantItems;
 
   if (!entry || !items.length) {
     return null;
@@ -559,6 +686,7 @@ export function getCityImageForContext(
       index,
       item,
       score: scoreImageAgainstThemes(
+        item,
         inferImageThemes(entry, item, variant),
         preferredThemes,
         index,
@@ -584,13 +712,10 @@ export function getAirportImage(
 ) {
   const upperCode = code.toUpperCase();
   const airportSlug =
-    airportOverrides[upperCode] ??
-    resolveSlug(getAirportCatalogEntry(upperCode)?.city ?? upperCode);
+    airportOverrides[upperCode] ?? resolveSlug(getDisplayPlaceName(upperCode));
 
   return (
-    getCityImageBySlug(airportSlug, variant, index) ??
-    getCityImageBySlug(resolveFallbackSlug(upperCode), variant, index) ??
-    getCityImageBySlug("istanbul", variant, 0)
+    getCityImageBySlug(airportSlug, variant, index) ?? null
   );
 }
 
@@ -602,18 +727,11 @@ export function getAirportImageForContext(
 ) {
   const upperCode = code.toUpperCase();
   const airportSlug =
-    airportOverrides[upperCode] ??
-    resolveSlug(getAirportCatalogEntry(upperCode)?.city ?? upperCode);
+    airportOverrides[upperCode] ?? resolveSlug(getDisplayPlaceName(upperCode));
 
   return (
     getCityImageForContext(airportSlug, variant, contextKey, preferredThemes) ??
-    getCityImageForContext(
-      resolveFallbackSlug(upperCode),
-      variant,
-      contextKey,
-      preferredThemes,
-    ) ??
-    getCityImageBySlug("istanbul", variant, 0)
+    null
   );
 }
 

@@ -29,15 +29,19 @@ npm-debug.log*
 yarn-debug.log*
 yarn-error.log*
 .pnpm-debug.log*
+.tmp-next-dev*.log
 
 # env files (can opt-in for committing if needed)
 .env*
 
 # vercel
 .vercel
+.playwright-cli/
 
 # typescript
 *.tsbuildinfo
 next-env.d.ts
 
 .vercel
+output-guide.html
+tbilisi-*.png

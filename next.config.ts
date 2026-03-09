@@ -22,6 +22,36 @@ const nextConfig: NextConfig = {
         destination: "https://rotamio.com/:path*",
         permanent: true,
       },
+      {
+        source: "/",
+        destination: "/tr",
+        permanent: true,
+      },
+      {
+        source: "/metodoloji",
+        destination: "/tr/metodoloji",
+        permanent: true,
+      },
+      {
+        source: "/affiliate-aciklama",
+        destination: "/tr/affiliate-aciklama",
+        permanent: true,
+      },
+      {
+        source: "/veri-kaynagi",
+        destination: "/tr/veri-kaynagi",
+        permanent: true,
+      },
+      {
+        source: "/rota/:pair",
+        destination: "/tr/rota/:pair",
+        permanent: true,
+      },
+      {
+        source: "/guides/:path*",
+        destination: "/tr/guides/:path*",
+        permanent: true,
+      },
     ];
   },
 };

@@ -1,23 +1,7 @@
 import type { Metadata } from "next";
-import { Fraunces, IBM_Plex_Mono, Space_Grotesk } from "next/font/google";
+import { getDocumentLanguage } from "@/lib/i18n";
 import { siteConfig } from "@/lib/site";
 import "./globals.css";
-
-const display = Fraunces({
-  subsets: ["latin"],
-  variable: "--font-display",
-});
-
-const sans = Space_Grotesk({
-  subsets: ["latin"],
-  variable: "--font-sans",
-});
-
-const mono = IBM_Plex_Mono({
-  subsets: ["latin"],
-  variable: "--font-mono",
-  weight: ["400", "500"],
-});
 
 export const metadata: Metadata = {
   metadataBase: new URL(siteConfig.siteUrl),
@@ -29,9 +13,6 @@ export const metadata: Metadata = {
   applicationName: siteConfig.name,
   keywords: [...siteConfig.keywords],
   category: "travel",
-  alternates: {
-    canonical: "/",
-  },
   openGraph: {
     type: "website",
     locale: siteConfig.locale,
@@ -76,18 +57,19 @@ export const metadata: Metadata = {
   },
 };
 
-export default function RootLayout({
+export default async function RootLayout({
   children,
+  params,
 }: Readonly<{
   children: React.ReactNode;
+  params?: Promise<{ lang?: string }>;
 }>) {
+  const resolvedParams = params ? await params : undefined;
+  const documentLanguage = getDocumentLanguage(resolvedParams?.lang);
+
   return (
-    <html lang="tr">
-      <body
-        className={`${display.variable} ${sans.variable} ${mono.variable} min-h-screen antialiased`}
-      >
-        {children}
-      </body>
+    <html lang={documentLanguage}>
+      <body className="min-h-screen antialiased">{children}</body>
     </html>
   );
 }

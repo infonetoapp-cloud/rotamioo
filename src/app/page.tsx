@@ -18,10 +18,17 @@ import {
   getRouteImage,
   getSpotlightImage,
 } from "@/lib/city-images";
+import { buildCityFallbackVisual } from "@/lib/city-visual";
+import {
+  defaultLocale,
+  getLocalizedPath,
+  localeMeta,
+  type ActiveLocale,
+} from "@/lib/i18n";
 import { getHomepageData } from "@/lib/rotamio-data";
 import { absoluteUrl, siteConfig } from "@/lib/site";
 
-export const revalidate = 900;
+export const homeRevalidate = 900;
 
 const homepagePrimaryImage = getHeroImage();
 const homepageSecondaryImage = getSpotlightImage();
@@ -63,29 +70,15 @@ type SearchParamsInput =
   | Record<string, string | string[] | undefined>
   | undefined;
 
-function buildRouteHref(originCode: string, destinationCode: string) {
-  return `/rota/${originCode.toLowerCase()}-${destinationCode.toLowerCase()}`;
-}
-
-function parseHeight(value: string) {
-  return Number.parseInt(value.replace("%", ""), 10) || 50;
-}
-
-function buildLinePath(points: Array<{ x: number; y: number }>) {
-  return points
-    .map((point, index) => `${index === 0 ? "M" : "L"} ${point.x} ${point.y}`)
-    .join(" ");
-}
-
-function buildAreaPath(points: Array<{ x: number; y: number }>, floorY: number) {
-  if (!points.length) {
-    return "";
-  }
-
-  const first = points[0];
-  const last = points[points.length - 1];
-
-  return `${buildLinePath(points)} L ${last.x} ${floorY} L ${first.x} ${floorY} Z`;
+function buildRouteHref(
+  locale: ActiveLocale,
+  originCode: string,
+  destinationCode: string,
+) {
+  return getLocalizedPath(
+    locale,
+    `/rota/${originCode.toLowerCase()}-${destinationCode.toLowerCase()}`,
+  );
 }
 
 function pickBadge(code: string) {
@@ -119,8 +112,10 @@ async function readSearchParams(searchParams: SearchParamsInput) {
 }
 
 export default async function Home({
+  locale = defaultLocale,
   searchParams,
 }: {
+  locale?: ActiveLocale;
   searchParams?: SearchParamsInput;
 }) {
   const resolvedSearchParams = await readSearchParams(searchParams);
@@ -130,6 +125,7 @@ export default async function Home({
   const originCode = resolveOriginSearchCode(
     explicitOrigin,
   );
+  const localizedHomePath = getLocalizedPath(locale, "/");
   const initialAirportSuggestions = getPopularAirportSearchPlaces();
   const homepage = await getHomepageData(originCode);
   const originName = getDisplayPlaceName(originCode);
@@ -143,7 +139,6 @@ export default async function Home({
     "London Heathrow",
   ];
   const heroImages = getHeroImages();
-  const heroFallbackImage = heroImages[0] ?? getSpotlightImage();
   const featuredRoutes = [
     ...homepage.liveDeals.map((deal, index) => {
       const city = getDisplayPlaceName(deal.destinationCode);
@@ -155,20 +150,11 @@ export default async function Home({
         badge: pickBadge(deal.destinationCode),
         city,
         destinationCode: deal.destinationCode,
-        href: deal.routeHref,
-        image:
-          image ??
-          ({
-            alt: `${originName} çıkışlı ${city} rota görseli`,
-            file: "",
-            height: 900,
-            pexelsId: 0,
-            photographer: "",
-            photographerUrl: "",
-            pexelsUrl: "",
-            src: heroFallbackImage,
-            width: 1400,
-          } as const),
+        href: buildRouteHref(locale, originCode, deal.destinationCode),
+        fallbackVisual: buildCityFallbackVisual(
+          `${originCode}:${deal.destinationCode}:${city}:card`,
+        ),
+        image,
         note: deal.label,
         price: deal.price,
         timing: deal.departureLabel,
@@ -193,22 +179,13 @@ export default async function Home({
 
         return {
           badge: pickBadge(bar.code),
-          city: bar.name,
+          city: getDisplayPlaceName(bar.code, bar.name),
           destinationCode: bar.code,
-          href: buildRouteHref(originCode, bar.code),
-          image:
-            image ??
-            ({
-              alt: `${originName} çıkışlı ${bar.name} rota görseli`,
-              file: "",
-              height: 900,
-              pexelsId: 0,
-              photographer: "",
-              photographerUrl: "",
-              pexelsUrl: "",
-              src: heroFallbackImage,
-              width: 1400,
-            } as const),
+          href: buildRouteHref(locale, originCode, bar.code),
+          fallbackVisual: buildCityFallbackVisual(
+            `${originCode}:${bar.code}:${bar.name}:card`,
+          ),
+          image,
           note: "Yeni fiyat sinyali",
           price: bar.price,
           timing: homepage.freshnessLabel,
@@ -240,7 +217,26 @@ export default async function Home({
       src: getSpotlightImage(),
       width: 2000,
     } as const);
-
+  const spotlightHasRealImage = Boolean(spotlightImage.file);
+  const spotlightFallbackVisual = buildCityFallbackVisual(
+    spotlightRoutes[0]
+      ? `${originCode}:${spotlightRoutes[0].destinationCode}:${spotlightRoutes[0].city}:spotlight`
+      : `${originCode}:spotlight:default`,
+  );
+  const dossierRoute = spotlightRoutes[0] ?? featuredRoutes[0] ?? null;
+  const dossierImage = dossierRoute
+    ? getRouteImage(
+        originCode,
+        dossierRoute.destinationCode,
+        "wide",
+        "route-dossier",
+      )
+    : null;
+  const dossierFallbackVisual = buildCityFallbackVisual(
+    dossierRoute
+      ? `${originCode}:${dossierRoute.destinationCode}:${dossierRoute.city}:dossier`
+      : `${originCode}:dossier:default`,
+  );
   const chartBars = homepage.topRouteBars.slice(0, 5);
   const chartWidth = 520;
   const chartHeight = 220;
@@ -252,26 +248,52 @@ export default async function Home({
       : chartWidth / 2;
   const chartPoints = chartBars.map((bar, index) => ({
     x: chartInsetX + chartSpan * index,
-    y: chartBaseY - (parseHeight(bar.height) / 100) * 116,
+    y: chartBaseY - ((Number.parseInt(bar.height.replace("%", ""), 10) || 50) / 100) * 116,
   }));
-  const sparklinePath = buildLinePath(chartPoints);
-  const areaPath = buildAreaPath(chartPoints, chartBaseY);
+  const sparklinePath = chartPoints
+    .map((point, index) => `${index === 0 ? "M" : "L"} ${point.x} ${point.y}`)
+    .join(" ");
+  const areaPath = chartPoints.length
+    ? `${sparklinePath} L ${chartPoints[chartPoints.length - 1].x} ${chartBaseY} L ${chartPoints[0].x} ${chartBaseY} Z`
+    : "";
+  const insightReasons = [
+    {
+      eyebrow: "Talep kırılması",
+      title: `${homepage.cheapestLabel} seviyesine inen kısa pencereyi ayırıyoruz.`,
+      copy: "Hat üstündeki baskı gevşediğinde fiyat eğrisi kısa süre boşluk veriyor.",
+    },
+    {
+      eyebrow: "Karar hızı",
+      title: spotlightRoutes.length
+        ? `${spotlightRoutes
+            .slice(0, 2)
+            .map((route) => route.city)
+            .join(" ve ")} gibi temiz rotaları öne çıkarıyoruz.`
+        : "Kısa uçuşlu ve karar verilebilir rotaları öne çıkarıyoruz.",
+      copy: "Vizesiz, kısa uçuşlu veya hafta sonuna oturan hatlar ilk sıraya yükseliyor.",
+    },
+    {
+      eyebrow: "Canlı radar",
+      title: `Radar ${homepage.freshnessLabel} içinde yeniden bakıyor.`,
+      copy: "Eski raporu değil, hâlâ alınabilir sinyali sayfada tutuyoruz.",
+    },
+  ];
 
   const structuredData = [
     {
       "@context": "https://schema.org",
       "@type": "WebSite",
       name: siteConfig.name,
-      url: absoluteUrl("/"),
-      inLanguage: "tr-TR",
+      url: absoluteUrl(localizedHomePath),
+      inLanguage: localeMeta[locale].languageTag,
       description: siteConfig.description,
     },
     {
       "@context": "https://schema.org",
       "@type": "CollectionPage",
       name: "Rotamio ana sayfa",
-      url: absoluteUrl("/"),
-      inLanguage: "tr-TR",
+      url: absoluteUrl(localizedHomePath),
+      inLanguage: localeMeta[locale].languageTag,
       description:
         "Çıkış havalimanına göre canlı rota düşüşlerini, şehir görselleri ve karar notlarıyla birlikte gösteren ana sayfa.",
       image: [homepagePrimaryImage, homepageSecondaryImage],
@@ -291,7 +313,10 @@ export default async function Home({
 
       <header className="pointer-events-none absolute inset-x-0 top-0 z-30">
         <div className="mx-auto flex w-full max-w-7xl items-center justify-center px-6 py-6 sm:px-8 lg:px-10">
-          <Link href="/" className="flex items-center gap-3 text-[var(--ink)]">
+          <Link
+            href={localizedHomePath}
+            className="flex items-center gap-3 text-[var(--ink)]"
+          >
             <Image
               alt="Rotamio"
               className="hidden h-10 w-auto brightness-0 invert drop-shadow-[0_10px_28px_rgba(0,0,0,0.18)] sm:block"
@@ -364,6 +389,7 @@ export default async function Home({
               className="group overflow-hidden rounded-[32px] border border-[var(--line)] bg-white shadow-[0_20px_60px_rgba(20,32,43,0.08)] transition-transform duration-200 hover:-translate-y-1"
             >
               <div className="relative h-80 overflow-hidden">
+                {route.image ? (
                 <Image
                   alt={`${originName} çıkışlı ${route.city} fırsat rotası görseli`}
                   className="object-cover transition-transform duration-700 group-hover:scale-105"
@@ -371,6 +397,13 @@ export default async function Home({
                   sizes="(min-width: 1280px) 24vw, (min-width: 768px) 48vw, 100vw"
                   src={route.image.src}
                 />
+                ) : (
+                  <div
+                    aria-hidden="true"
+                    className="absolute inset-0 transition-transform duration-700 group-hover:scale-105"
+                    style={route.fallbackVisual}
+                  />
+                )}
                 <div className="absolute inset-0 bg-[linear-gradient(180deg,rgba(14,18,25,0.08),rgba(14,18,25,0.72))]" />
                 <div className="absolute left-5 top-5 inline-flex rounded-full bg-white/92 px-3 py-1 text-xs font-medium text-[var(--ink)]">
                   {route.badge}
@@ -397,6 +430,7 @@ export default async function Home({
 
       <section className="mx-auto w-full max-w-7xl px-6 pb-16 sm:px-8 lg:px-10">
         <article className="relative overflow-hidden rounded-[40px] border border-[var(--line-strong)] shadow-[0_28px_90px_rgba(20,32,43,0.14)]">
+          {spotlightHasRealImage ? (
           <Image
             alt={`${originName} çıkışlı öne çıkan rota seçkisi görseli`}
             className="object-cover"
@@ -404,6 +438,13 @@ export default async function Home({
             sizes="(min-width: 1024px) 100vw, 100vw"
             src={spotlightImage.src}
           />
+          ) : (
+            <div
+              aria-hidden="true"
+              className="absolute inset-0"
+              style={spotlightFallbackVisual}
+            />
+          )}
           <div className="absolute inset-0 bg-[linear-gradient(115deg,rgba(13,25,35,0.82),rgba(13,25,35,0.3)_56%,rgba(13,25,35,0.78))]" />
 
           <div className="relative z-10 grid min-h-[340px] gap-8 px-6 py-8 text-white sm:px-8 sm:py-10 lg:grid-cols-[1.05fr_0.95fr] lg:px-10">
@@ -441,14 +482,148 @@ export default async function Home({
         </article>
       </section>
 
+      <section className="mx-auto w-full max-w-7xl px-6 pb-20 sm:px-8 lg:px-10">
+        <article className="relative overflow-hidden rounded-[40px] border border-[rgba(255,255,255,0.05)] bg-[#0d1721] text-white shadow-[0_36px_120px_rgba(12,20,28,0.2)]">
+          <div className="absolute inset-0 bg-[radial-gradient(circle_at_16%_14%,rgba(89,170,184,0.18),transparent_28%),radial-gradient(circle_at_84%_18%,rgba(144,195,255,0.12),transparent_24%),linear-gradient(180deg,#101923_0%,#0b141d_100%)]" />
+          <div className="absolute inset-x-0 top-0 h-px bg-white/10" />
+
+          <div className="relative z-10 grid gap-10 px-6 py-7 sm:px-8 sm:py-8 lg:grid-cols-[1.05fr_0.95fr] lg:px-10 lg:py-10">
+            <div className="flex flex-col justify-between gap-8">
+              <div className="max-w-2xl">
+                <p className="text-sm uppercase tracking-[0.24em] text-white/42">
+                  Neden şimdi ucuz?
+                </p>
+                <h2 className="mt-4 max-w-2xl font-display text-4xl leading-[1.02] tracking-[-0.045em] text-white sm:text-[3.2rem]">
+                  Ham fiyat düşüşünü okunabilir bir rota sinyaline çeviriyoruz.
+                </h2>
+                <p className="mt-4 max-w-xl text-base leading-7 text-white/58">
+                  Grafik kalabalığı değil, karar anında işe yarayan üç net nedeni bırakıyoruz.
+                </p>
+              </div>
+
+              <div className="space-y-1.5">
+                {insightReasons.map((reason, index) => (
+                  <article
+                    key={reason.eyebrow}
+                    className={`grid gap-4 py-5 sm:grid-cols-[68px_1fr] sm:items-start ${
+                      index === 0 ? "" : "border-t border-white/10"
+                    }`}
+                  >
+                    <div className="flex h-11 w-11 items-center justify-center rounded-full border border-white/12 bg-white/[0.04] text-sm font-semibold text-white/82">
+                      {String(index + 1).padStart(2, "0")}
+                    </div>
+                    <div>
+                      <p className="text-[11px] uppercase tracking-[0.24em] text-white/42">
+                        {reason.eyebrow}
+                      </p>
+                      <h3 className="mt-2 max-w-xl font-display text-[2rem] leading-[1.04] tracking-[-0.04em] text-white">
+                        {reason.title}
+                      </h3>
+                      <p className="mt-3 max-w-lg text-sm leading-7 text-white/56">
+                        {reason.copy}
+                      </p>
+                    </div>
+                  </article>
+                ))}
+              </div>
+            </div>
+
+            <div className="flex flex-col gap-5">
+              <Link
+                href={dossierRoute?.href ?? localizedHomePath}
+                className="group relative flex h-full flex-col overflow-hidden rounded-[32px] border border-white/10 bg-white/[0.04] transition-transform duration-200 hover:-translate-y-0.5"
+              >
+                <div className="px-6 py-6 sm:px-7 sm:py-7">
+                  <p className="text-sm uppercase tracking-[0.24em] text-white/42">
+                    Bugünün rota dosyası
+                  </p>
+                  <h3 className="mt-4 max-w-md font-display text-5xl leading-[0.96] tracking-[-0.05em] text-white">
+                    {dossierRoute?.city ?? `${originName} çıkışlı radar`}
+                  </h3>
+                  <p className="mt-4 max-w-lg text-base leading-7 text-white/58">
+                    {dossierRoute
+                      ? `${originName} çıkışında ${dossierRoute.note.toLowerCase()} oluştu. Bu rota şu an kısa karar alınabilecek bir seviyede.`
+                      : `${originName} çıkışında temiz kalan en net fırsat sinyalini burada tek rota dosyası olarak öne alıyoruz.`}
+                  </p>
+
+                  <div className="mt-6 grid gap-3 border-t border-white/10 pt-5 sm:grid-cols-3">
+                    <div>
+                      <p className="text-[11px] uppercase tracking-[0.22em] text-white/42">
+                        Seviye
+                      </p>
+                      <p className="mt-2 text-2xl font-semibold text-white">
+                        {dossierRoute?.price ?? homepage.cheapestLabel}
+                      </p>
+                    </div>
+                    <div>
+                      <p className="text-[11px] uppercase tracking-[0.22em] text-white/42">
+                        Son sinyal
+                      </p>
+                      <p className="mt-2 text-2xl font-semibold text-white">
+                        {dossierRoute?.timing ?? homepage.freshnessLabel}
+                      </p>
+                    </div>
+                    <div>
+                      <p className="text-[11px] uppercase tracking-[0.22em] text-white/42">
+                        Çerçeve
+                      </p>
+                      <p className="mt-2 text-2xl font-semibold text-white">
+                        {dossierRoute?.badge ?? "Radar"}
+                      </p>
+                    </div>
+                  </div>
+                </div>
+
+                <div className="relative min-h-[280px] flex-1 overflow-hidden border-t border-white/10">
+                  {dossierImage ? (
+                    <Image
+                      alt={`${originName} çıkışlı ${dossierRoute?.city ?? "öne çıkan"} rota dosyası görseli`}
+                      className="object-cover transition-transform duration-700 group-hover:scale-105"
+                      fill
+                      sizes="(min-width: 1024px) 48vw, 100vw"
+                      src={dossierImage.src}
+                    />
+                  ) : (
+                    <div
+                      aria-hidden="true"
+                      className="absolute inset-0"
+                      style={dossierFallbackVisual}
+                    />
+                  )}
+                  <div className="absolute inset-0 bg-[linear-gradient(180deg,rgba(9,17,24,0.08),rgba(9,17,24,0.56))]" />
+                </div>
+              </Link>
+
+              <div className="rounded-[28px] border border-white/10 bg-white/[0.03] px-5 py-5">
+                <div className="grid gap-6 lg:grid-cols-[0.88fr_1.12fr] lg:items-center">
+                  <div>
+                    <p className="text-[11px] uppercase tracking-[0.24em] text-white/42">
+                      Alarm
+                    </p>
+                    <h3 className="mt-3 font-display text-3xl leading-[1.02] tracking-[-0.04em] text-white">
+                      Fırsat görünür olunca haber ver.
+                    </h3>
+                    <p className="mt-3 max-w-md text-sm leading-6 text-white/56">
+                      Uzun bülten yok. Sadece gerçekten sarkan rota tekrar görünür hale gelirse kısa bir uyarı.
+                    </p>
+                  </div>
+
+                  <AlertSignupForm variant="inline-dark" />
+                </div>
+              </div>
+            </div>
+          </div>
+        </article>
+      </section>
+
       <section
         id="grafik"
-        className="mx-auto w-full max-w-7xl px-6 pb-16 sm:px-8 lg:px-10"
+        className="hidden"
       >
         <div className="grid gap-6 lg:grid-cols-[1.05fr_0.95fr]">
           <article className="rounded-[36px] border border-[var(--line)] bg-white/84 p-7 shadow-[0_24px_70px_rgba(20,32,43,0.07)] sm:p-8">
             <p className="text-sm uppercase tracking-[0.24em] text-[var(--petrol)]">
-              Normalinden ucuz
+              Neden şimdi ucuz?
             </p>
             <h2 className="mt-3 font-display text-4xl leading-tight tracking-[-0.04em] text-[var(--ink)]">
               Aşağı sarkan fiyatları ayıklıyoruz
@@ -541,7 +716,7 @@ export default async function Home({
 
       <section
         id="alarm"
-        className="mx-auto w-full max-w-7xl px-6 pb-20 sm:px-8 lg:px-10"
+        className="hidden"
       >
         <article className="rounded-[40px] border border-[var(--line-strong)] bg-[linear-gradient(160deg,rgba(20,32,43,0.98),rgba(14,90,97,0.92))] px-6 py-8 text-white shadow-[0_28px_90px_rgba(20,32,43,0.18)] sm:px-8 lg:px-10">
           <div className="grid gap-8 lg:grid-cols-[1fr_auto] lg:items-center">
@@ -566,16 +741,22 @@ export default async function Home({
           temiz göstermektir.
         </p>
         <div className="flex flex-wrap items-center gap-4">
-          <Link href="/metodoloji" className="transition-colors hover:text-[var(--ink)]">
+          <Link
+            href={getLocalizedPath(locale, "/metodoloji")}
+            className="transition-colors hover:text-[var(--ink)]"
+          >
             Metodoloji
           </Link>
           <Link
-            href="/affiliate-aciklama"
+            href={getLocalizedPath(locale, "/affiliate-aciklama")}
             className="transition-colors hover:text-[var(--ink)]"
           >
             Affiliate açıklama
           </Link>
-          <Link href="/veri-kaynagi" className="transition-colors hover:text-[var(--ink)]">
+          <Link
+            href={getLocalizedPath(locale, "/veri-kaynagi")}
+            className="transition-colors hover:text-[var(--ink)]"
+          >
             Veri kaynağı
           </Link>
         </div>

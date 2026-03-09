@@ -1,4 +1,4 @@
-import { NextResponse } from "next/server";
+﻿import { NextResponse } from "next/server";
 import { sql } from "@/lib/database";
 
 const emailPattern = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;

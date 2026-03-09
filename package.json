@@ -7,6 +7,8 @@
     "build": "next build",
     "start": "next start",
     "lint": "eslint",
+    "assets:ensure:cities": "node --env-file=.env.local scripts/ensure-city-image-assets.mjs",
+    "assets:score:cities": "node scripts/score-city-image-library.mjs",
     "assets:sync:cities": "node --env-file=.env.local scripts/sync-pexels-city-images.mjs",
     "r2:setup": "node --env-file=.env.local scripts/setup-r2-assets.mjs",
     "r2:upload:images": "node --env-file=.env.local scripts/upload-r2-images.mjs",
@@ -19,6 +21,7 @@
   "dependencies": {
     "@neondatabase/serverless": "^1.0.2",
     "@upstash/redis": "^1.36.3",
+    "lucide-react": "^0.577.0",
     "next": "16.1.6",
     "react": "19.2.3",
     "react-dom": "19.2.3"

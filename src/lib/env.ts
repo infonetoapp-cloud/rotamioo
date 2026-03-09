@@ -9,17 +9,43 @@ function requireEnv(name: string) {
 }
 
 export const env = {
-  NEXT_PUBLIC_SITE_URL:
-    process.env.NEXT_PUBLIC_SITE_URL ?? "http://localhost:3000",
-  TRAVELPAYOUTS_TOKEN: requireEnv("TRAVELPAYOUTS_TOKEN"),
-  TRAVELPAYOUTS_MARKER: requireEnv("TRAVELPAYOUTS_MARKER"),
-  DATABASE_URL: requireEnv("DATABASE_URL"),
-  NEON_API_KEY: process.env.NEON_API_KEY,
-  UPSTASH_REDIS_REST_URL: requireEnv("UPSTASH_REDIS_REST_URL"),
-  UPSTASH_REDIS_REST_TOKEN: requireEnv("UPSTASH_REDIS_REST_TOKEN"),
-  RESEND_API_KEY: process.env.RESEND_API_KEY,
-  ALERT_FROM_EMAIL: process.env.ALERT_FROM_EMAIL,
-  TELEGRAM_BOT_TOKEN: process.env.TELEGRAM_BOT_TOKEN,
-  TELEGRAM_CHAT_ID: process.env.TELEGRAM_CHAT_ID,
-  SENTRY_DSN: process.env.SENTRY_DSN,
+  get NEXT_PUBLIC_SITE_URL() {
+    return process.env.NEXT_PUBLIC_SITE_URL ?? "http://localhost:3000";
+  },
+  get TRAVELPAYOUTS_TOKEN() {
+    return requireEnv("TRAVELPAYOUTS_TOKEN");
+  },
+  get TRAVELPAYOUTS_MARKER() {
+    return requireEnv("TRAVELPAYOUTS_MARKER");
+  },
+  get TRAVELPAYOUTS_TRS() {
+    return process.env.TRAVELPAYOUTS_TRS;
+  },
+  get DATABASE_URL() {
+    return requireEnv("DATABASE_URL");
+  },
+  get NEON_API_KEY() {
+    return process.env.NEON_API_KEY;
+  },
+  get UPSTASH_REDIS_REST_URL() {
+    return requireEnv("UPSTASH_REDIS_REST_URL");
+  },
+  get UPSTASH_REDIS_REST_TOKEN() {
+    return requireEnv("UPSTASH_REDIS_REST_TOKEN");
+  },
+  get RESEND_API_KEY() {
+    return process.env.RESEND_API_KEY;
+  },
+  get ALERT_FROM_EMAIL() {
+    return process.env.ALERT_FROM_EMAIL;
+  },
+  get TELEGRAM_BOT_TOKEN() {
+    return process.env.TELEGRAM_BOT_TOKEN;
+  },
+  get TELEGRAM_CHAT_ID() {
+    return process.env.TELEGRAM_CHAT_ID;
+  },
+  get SENTRY_DSN() {
+    return process.env.SENTRY_DSN;
+  },
 } as const;

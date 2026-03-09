@@ -1,4 +1,4 @@
-import type { Metadata } from "next";
+﻿import type { Metadata } from "next";
 
 export const metadata: Metadata = {
   title: "Affiliate Açıklama",
@@ -28,7 +28,7 @@ export default function AffiliateDisclosurePage() {
         </section>
         <section className="rounded-[28px] border border-[var(--line)] bg-white/80 p-6">
           Amaç sadece “fiyat var” demek değildir. Amaç, hangi rotanın neden ilginç
-          olduğunu ve neden şimdi takip edilmesi gerektiğini göstermek.
+          olduğunu ve neden şimdi takip edilmesi gerektiğini göstermektir.
         </section>
       </div>
     </main>

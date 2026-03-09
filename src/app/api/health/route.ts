@@ -8,12 +8,13 @@ export async function GET() {
       sql`select now() as now`,
       redis.ping(),
     ]);
+    const databaseRows = databaseResult as Array<{ now?: string | null }>;
 
     return NextResponse.json({
       status: "ok",
       database: {
         ok: true,
-        now: databaseResult[0]?.now ?? null,
+        now: databaseRows[0]?.now ?? null,
       },
       redis: {
         ok: redisResult === "PONG",

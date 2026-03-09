@@ -1,4 +1,5 @@
 import Link from "next/link";
+import { defaultLocale, getLocalizedPath } from "@/lib/i18n";
 
 export default function NotFound() {
   return (
@@ -14,7 +15,7 @@ export default function NotFound() {
         yayına alıyoruz. Ana sayfaya dönüp bugün radarda olan fırsatlara bakabilirsin.
       </p>
       <Link
-        href="/"
+        href={getLocalizedPath(defaultLocale, "/")}
         className="mt-8 rounded-full bg-[var(--ink)] px-6 py-3 text-sm font-medium text-white transition-transform duration-200 hover:-translate-y-0.5"
       >
         Ana sayfaya dön

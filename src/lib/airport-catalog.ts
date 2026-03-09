@@ -34,6 +34,43 @@ const searchCatalog = airportSearchCatalog as AirportSearchPlace[];
 const searchCatalogByCode = new Map(
   searchCatalog.map((place) => [place.code.toUpperCase(), place]),
 );
+const placeCodeAliases: Record<string, string> = {
+  ANK: "ESB",
+  BUH: "OTP",
+  IZM: "ADB",
+  LON: "LHR",
+  MIL: "MXP",
+  NYC: "JFK",
+  OSA: "KIX",
+  PAR: "CDG",
+  ROM: "FCO",
+  SAO: "GRU",
+  SEL: "ICN",
+  STO: "ARN",
+  TYO: "HND",
+  YTO: "YYZ",
+};
+const placeNameOverrides: Record<string, string> = {
+  BVA: "Paris",
+  CRL: "Brussels",
+  DMM: "Dammam",
+  EWR: "New York",
+  HND: "Tokyo",
+  LBG: "Paris",
+  LGA: "New York",
+  LIN: "Milan",
+  LTN: "London",
+  NRT: "Tokyo",
+  SAO: "São Paulo",
+  SEN: "London",
+  STN: "London",
+  STO: "Stockholm",
+  SWF: "New York",
+  TSF: "Venice",
+  URA: "Uralsk",
+  VCE: "Venice",
+  YVR: "Vancouver",
+};
 const popularAirportOrder = [
   "IST",
   "SAW",
@@ -71,6 +108,22 @@ function normalizeSearchText(value: string) {
     .replace(/[\u0300-\u036f]/g, "")
     .replace(/[^a-z0-9]+/g, " ")
     .trim();
+}
+
+function sanitizePlaceName(value?: string | null) {
+  if (!value) {
+    return "";
+  }
+
+  return value
+    .replace(/\s*\([^)]*\)/g, "")
+    .replace(/^Ed\s+/i, "")
+    .replace(/\s{2,}/g, " ")
+    .trim();
+}
+
+function resolveAliasCode(code: string) {
+  return placeCodeAliases[code.toUpperCase()] ?? code.toUpperCase();
 }
 
 function scoreAirportSearchPlace(place: AirportSearchPlace, query: string) {
@@ -119,11 +172,17 @@ function scoreAirportSearchPlace(place: AirportSearchPlace, query: string) {
 }
 
 export function getAirportCatalogEntry(code: string) {
-  return catalog[code.toUpperCase()] ?? null;
+  const upperCode = code.toUpperCase();
+  return catalog[upperCode] ?? catalog[resolveAliasCode(upperCode)] ?? null;
 }
 
 export function getAirportSearchPlace(code: string) {
-  return searchCatalogByCode.get(code.toUpperCase()) ?? null;
+  const upperCode = code.toUpperCase();
+  return (
+    searchCatalogByCode.get(upperCode) ??
+    searchCatalogByCode.get(resolveAliasCode(upperCode)) ??
+    null
+  );
 }
 
 export function getPopularAirportSearchPlaces(limit = 8) {
@@ -191,28 +250,45 @@ export function resolveOriginSearchCode(rawValue?: string | null) {
 }
 
 export function getDisplayPlaceName(code: string, fallbackName?: string | null) {
-  const entry = getAirportCatalogEntry(code);
-  const searchPlace = getAirportSearchPlace(code);
+  const upperCode = code.toUpperCase();
+  const overrideName = placeNameOverrides[upperCode];
+  const entry = getAirportCatalogEntry(upperCode);
+  const searchPlace = getAirportSearchPlace(upperCode);
+  const cleanedFallback = sanitizePlaceName(fallbackName);
 
-  if (fallbackName && fallbackName.trim() && fallbackName !== code) {
-    return fallbackName;
+  if (overrideName) {
+    return overrideName;
   }
 
-  return entry?.city ?? searchPlace?.city ?? code;
+  if (cleanedFallback && cleanedFallback !== upperCode) {
+    return cleanedFallback;
+  }
+
+  return (
+    sanitizePlaceName(entry?.city) ||
+    sanitizePlaceName(searchPlace?.city) ||
+    upperCode
+  );
 }
 
 export function getDisplayAirportName(
   code: string,
   fallbackAirport?: string | null,
 ) {
-  const entry = getAirportCatalogEntry(code);
-  const searchPlace = getAirportSearchPlace(code);
+  const upperCode = code.toUpperCase();
+  const entry = getAirportCatalogEntry(upperCode);
+  const searchPlace = getAirportSearchPlace(upperCode);
+  const cleanedFallback = sanitizePlaceName(fallbackAirport);
 
-  if (fallbackAirport && fallbackAirport.trim() && fallbackAirport !== code) {
-    return fallbackAirport;
+  if (cleanedFallback && cleanedFallback !== upperCode) {
+    return cleanedFallback;
   }
 
-  return entry?.airport ?? searchPlace?.airport ?? code;
+  return (
+    sanitizePlaceName(entry?.airport) ||
+    sanitizePlaceName(searchPlace?.airport) ||
+    upperCode
+  );
 }
 
 export function getRouteDiscoveryRank(input: {

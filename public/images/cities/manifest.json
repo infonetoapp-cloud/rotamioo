@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-03-07T18:24:37.351Z",
+  "generatedAt": "2026-03-07T22:57:45.558Z",
   "source": "Pexels API",
   "note": "Görseller Pexels API ile indirildi, SEO için adlandırıldı ve production tarafında statik asset olarak servis edilir.",
   "cities": [
@@ -562,6 +562,68 @@
       }
     },
     {
+      "city": "Basel",
+      "country": "İsviçre",
+      "slug": "basel",
+      "updatedAt": "2026-03-07T21:32:08.145Z",
+      "variants": {
+        "wide": [
+          {
+            "alt": "Basel, İsviçre skyline görünümü",
+            "file": "/images/cities/basel/basel-wide-01.jpeg",
+            "height": 4865,
+            "pexelsId": 31716232,
+            "photographer": "Ramon Karolan",
+            "photographerUrl": "https://www.pexels.com/@ramonkaphotography",
+            "pexelsUrl": "https://www.pexels.com/photo/dramatic-basel-cityscape-at-sunset-by-the-rhine-31716232/",
+            "width": 7290
+          },
+          {
+            "alt": "Basel, İsviçre skyline görünümü",
+            "file": "/images/cities/basel/basel-wide-02.jpeg",
+            "height": 4850,
+            "pexelsId": 31716245,
+            "photographer": "Ramon Karolan",
+            "photographerUrl": "https://www.pexels.com/@ramonkaphotography",
+            "pexelsUrl": "https://www.pexels.com/photo/scenic-view-of-basel-cityscape-along-rhine-river-31716245/",
+            "width": 7267
+          }
+        ],
+        "card": [
+          {
+            "alt": "Basel, İsviçre tarihi sokak atmosferi",
+            "file": "/images/cities/basel/basel-card-01.jpeg",
+            "height": 7005,
+            "pexelsId": 31716221,
+            "photographer": "Ramon Karolan",
+            "photographerUrl": "https://www.pexels.com/@ramonkaphotography",
+            "pexelsUrl": "https://www.pexels.com/photo/historic-architecture-in-basel-street-scene-31716221/",
+            "width": 4675
+          },
+          {
+            "alt": "Basel, İsviçre tarihi sokak atmosferi",
+            "file": "/images/cities/basel/basel-card-02.jpeg",
+            "height": 7360,
+            "pexelsId": 31716419,
+            "photographer": "Ramon Karolan",
+            "photographerUrl": "https://www.pexels.com/@ramonkaphotography",
+            "pexelsUrl": "https://www.pexels.com/photo/charming-basel-fountain-statue-in-summer-setting-31716419/",
+            "width": 4912
+          },
+          {
+            "alt": "Basel, İsviçre tarihi sokak atmosferi",
+            "file": "/images/cities/basel/basel-card-03.jpeg",
+            "height": 7345,
+            "pexelsId": 31716433,
+            "photographer": "Ramon Karolan",
+            "photographerUrl": "https://www.pexels.com/@ramonkaphotography",
+            "pexelsUrl": "https://www.pexels.com/photo/charming-narrow-alleyway-in-old-basel-31716433/",
+            "width": 4902
+          }
+        ]
+      }
+    },
+    {
       "city": "Batumi",
       "country": "Georgia",
       "slug": "batumi",
@@ -743,6 +805,68 @@
             "photographerUrl": "https://www.pexels.com/@nikitapishchugin",
             "pexelsUrl": "https://www.pexels.com/photo/lights-over-street-with-rotes-rathaus-behind-in-berlin-at-night-18883058/",
             "width": 4160
+          }
+        ]
+      }
+    },
+    {
+      "city": "Bodrum",
+      "country": "Türkiye",
+      "slug": "bodrum",
+      "updatedAt": "2026-03-07T21:24:09.215Z",
+      "variants": {
+        "wide": [
+          {
+            "alt": "Bodrum, Türkiye skyline görünümü",
+            "file": "/images/cities/bodrum/bodrum-wide-01.jpeg",
+            "height": 6336,
+            "pexelsId": 33135680,
+            "photographer": "ugur gurtekin",
+            "photographerUrl": "https://www.pexels.com/@ugur-gurtekin-2150013387",
+            "pexelsUrl": "https://www.pexels.com/photo/stunning-view-of-bodrum-castle-and-marina-in-turkiye-33135680/",
+            "width": 9504
+          },
+          {
+            "alt": "Bodrum, Türkiye skyline görünümü",
+            "file": "/images/cities/bodrum/bodrum-wide-02.jpeg",
+            "height": 4160,
+            "pexelsId": 9861036,
+            "photographer": "Sami  Aksu",
+            "photographerUrl": "https://www.pexels.com/@sami-aksu-48867324",
+            "pexelsUrl": "https://www.pexels.com/photo/watercrafts-on-ocean-9861036/",
+            "width": 6240
+          }
+        ],
+        "card": [
+          {
+            "alt": "Bodrum, Türkiye şehir ve seyahat atmosferi",
+            "file": "/images/cities/bodrum/bodrum-card-01.jpeg",
+            "height": 8192,
+            "pexelsId": 36065481,
+            "photographer": "Muhammed Gündüz",
+            "photographerUrl": "https://www.pexels.com/@muhammed-gunduz-383792461",
+            "pexelsUrl": "https://www.pexels.com/photo/aerial-view-of-bodrum-marina-at-twilight-36065481/",
+            "width": 4608
+          },
+          {
+            "alt": "Bodrum, Türkiye şehir ve seyahat atmosferi",
+            "file": "/images/cities/bodrum/bodrum-card-02.jpeg",
+            "height": 8188,
+            "pexelsId": 36289016,
+            "photographer": "Muhammed Gündüz",
+            "photographerUrl": "https://www.pexels.com/@muhammed-gunduz-383792461",
+            "pexelsUrl": "https://www.pexels.com/photo/aerial-view-of-marina-in-bodrum-turkiye-36289016/",
+            "width": 4607
+          },
+          {
+            "alt": "Bodrum, Türkiye şehir ve seyahat atmosferi",
+            "file": "/images/cities/bodrum/bodrum-card-03.jpeg",
+            "height": 8064,
+            "pexelsId": 35022986,
+            "photographer": "Muhammed Gündüz",
+            "photographerUrl": "https://www.pexels.com/@muhammed-gunduz-383792461",
+            "pexelsUrl": "https://www.pexels.com/photo/aerial-view-of-bodrum-marina-at-sunset-35022986/",
+            "width": 4536
           }
         ]
       }
@@ -934,6 +1058,192 @@
       }
     },
     {
+      "city": "Kahire",
+      "country": "Mısır",
+      "slug": "cairo",
+      "updatedAt": "2026-03-07T22:10:52.101Z",
+      "variants": {
+        "wide": [
+          {
+            "alt": "Kahire, Mısır skyline görünümü",
+            "file": "/images/cities/cairo/cairo-wide-01.jpeg",
+            "height": 4000,
+            "pexelsId": 12607742,
+            "photographer": "Ahmed Aziz",
+            "photographerUrl": "https://www.pexels.com/@ahmed-aziz-126288236",
+            "pexelsUrl": "https://www.pexels.com/photo/cairo-nile-river-12607742/",
+            "width": 6000
+          },
+          {
+            "alt": "Kahire, Mısır skyline görünümü",
+            "file": "/images/cities/cairo/cairo-wide-02.jpeg",
+            "height": 4000,
+            "pexelsId": 35797719,
+            "photographer": "Eslam  Magdy",
+            "photographerUrl": "https://www.pexels.com/@eslam-magdy-2159110394",
+            "pexelsUrl": "https://www.pexels.com/photo/cairo-foggy-skyline-with-the-iconic-cairo-tower-35797719/",
+            "width": 6000
+          }
+        ],
+        "card": [
+          {
+            "alt": "Kahire, Mısır tarihi sokak atmosferi",
+            "file": "/images/cities/cairo/cairo-card-01.jpeg",
+            "height": 6072,
+            "pexelsId": 10455874,
+            "photographer": "Simon Berger",
+            "photographerUrl": "https://www.pexels.com/@simon73",
+            "pexelsUrl": "https://www.pexels.com/photo/a-tree-trunk-near-a-wooden-door-of-a-building-10455874/",
+            "width": 4552
+          },
+          {
+            "alt": "Kahire, Mısır tarihi sokak atmosferi",
+            "file": "/images/cities/cairo/cairo-card-02.jpeg",
+            "height": 6240,
+            "pexelsId": 35387558,
+            "photographer": "Tito Zzzz",
+            "photographerUrl": "https://www.pexels.com/@tizzy",
+            "pexelsUrl": "https://www.pexels.com/photo/historic-mosque-in-cairo-under-clear-sky-35387558/",
+            "width": 4160
+          },
+          {
+            "alt": "Kahire, Mısır tarihi sokak atmosferi",
+            "file": "/images/cities/cairo/cairo-card-03.jpeg",
+            "height": 6016,
+            "pexelsId": 7820307,
+            "photographer": "MUHAMMAD HAFIZH",
+            "photographerUrl": "https://www.pexels.com/@muhammad-hafizh-44056874",
+            "pexelsUrl": "https://www.pexels.com/photo/monochrome-photograph-of-an-alley-with-closed-stores-7820307/",
+            "width": 4000
+          }
+        ]
+      }
+    },
+    {
+      "city": "Chicago",
+      "country": "Amerika Birleşik Devletleri",
+      "slug": "chicago",
+      "updatedAt": "2026-03-07T21:24:13.924Z",
+      "variants": {
+        "wide": [
+          {
+            "alt": "Chicago, Amerika Birleşik Devletleri skyline görünümü",
+            "file": "/images/cities/chicago/chicago-wide-01.jpeg",
+            "height": 4000,
+            "pexelsId": 919220,
+            "photographer": "Gotta Be Worth It",
+            "photographerUrl": "https://www.pexels.com/@myersmc16",
+            "pexelsUrl": "https://www.pexels.com/photo/high-rise-buildings-under-white-clouds-and-blue-sky-919220/",
+            "width": 6016
+          },
+          {
+            "alt": "Chicago, Amerika Birleşik Devletleri skyline görünümü",
+            "file": "/images/cities/chicago/chicago-wide-02.jpeg",
+            "height": 4000,
+            "pexelsId": 33353870,
+            "photographer": "Jennifer Cher",
+            "photographerUrl": "https://www.pexels.com/@jennifer-cher-2149880310",
+            "pexelsUrl": "https://www.pexels.com/photo/chicago-skyline-with-iconic-red-steel-bridge-33353870/",
+            "width": 6000
+          }
+        ],
+        "card": [
+          {
+            "alt": "Chicago, Amerika Birleşik Devletleri şehir ve seyahat atmosferi",
+            "file": "/images/cities/chicago/chicago-card-01.jpeg",
+            "height": 6796,
+            "pexelsId": 33987492,
+            "photographer": "Vladislav Lolenko",
+            "photographerUrl": "https://www.pexels.com/@bobelnuk",
+            "pexelsUrl": "https://www.pexels.com/photo/chicago-downtown-skyline-with-iconic-bridge-33987492/",
+            "width": 4531
+          },
+          {
+            "alt": "Chicago, Amerika Birleşik Devletleri şehir ve seyahat atmosferi",
+            "file": "/images/cities/chicago/chicago-card-02.jpeg",
+            "height": 6593,
+            "pexelsId": 33987613,
+            "photographer": "Vladislav Lolenko",
+            "photographerUrl": "https://www.pexels.com/@bobelnuk",
+            "pexelsUrl": "https://www.pexels.com/photo/aerial-view-of-chicago-skyline-with-lake-michigan-33987613/",
+            "width": 4395
+          },
+          {
+            "alt": "Chicago, Amerika Birleşik Devletleri şehir ve seyahat atmosferi",
+            "file": "/images/cities/chicago/chicago-card-03.jpeg",
+            "height": 7008,
+            "pexelsId": 33987582,
+            "photographer": "Vladislav Lolenko",
+            "photographerUrl": "https://www.pexels.com/@bobelnuk",
+            "pexelsUrl": "https://www.pexels.com/photo/aerial-view-of-chicago-skyline-under-cloudy-skies-33987582/",
+            "width": 4672
+          }
+        ]
+      }
+    },
+    {
+      "city": "Kişinev",
+      "country": "Moldova",
+      "slug": "chisinau",
+      "updatedAt": "2026-03-07T22:10:55.806Z",
+      "variants": {
+        "wide": [
+          {
+            "alt": "Kişinev, Moldova skyline görünümü",
+            "file": "/images/cities/chisinau/chisinau-wide-01.jpeg",
+            "height": 5376,
+            "pexelsId": 14465110,
+            "photographer": "Alexandr Lipov",
+            "photographerUrl": "https://www.pexels.com/@yoomee",
+            "pexelsUrl": "https://www.pexels.com/photo/aerial-view-of-an-urban-area-14465110/",
+            "width": 7200
+          },
+          {
+            "alt": "Kişinev, Moldova skyline görünümü",
+            "file": "/images/cities/chisinau/chisinau-wide-02.jpeg",
+            "height": 4000,
+            "pexelsId": 16628898,
+            "photographer": "Igor Meghega",
+            "photographerUrl": "https://www.pexels.com/@igor-meghega-315695093",
+            "pexelsUrl": "https://www.pexels.com/photo/bonjour-cafe-in-chisinau-an-atmosphere-of-peace-and-love-16628898/",
+            "width": 6000
+          }
+        ],
+        "card": [
+          {
+            "alt": "Kişinev, Moldova sokak ve seyahat atmosferi",
+            "file": "/images/cities/chisinau/chisinau-card-01.jpeg",
+            "height": 9984,
+            "pexelsId": 10299006,
+            "photographer": "Marius Grigoriu",
+            "photographerUrl": "https://www.pexels.com/@marius-grigoriu-83082686",
+            "pexelsUrl": "https://www.pexels.com/photo/the-triumphal-arch-near-the-street-10299006/",
+            "width": 8871
+          },
+          {
+            "alt": "Kişinev, Moldova sokak ve seyahat atmosferi",
+            "file": "/images/cities/chisinau/chisinau-card-02.jpeg",
+            "height": 11247,
+            "pexelsId": 10299007,
+            "photographer": "Marius Grigoriu",
+            "photographerUrl": "https://www.pexels.com/@marius-grigoriu-83082686",
+            "pexelsUrl": "https://www.pexels.com/photo/triumphal-arch-under-cloudy-sky-10299007/",
+            "width": 7665
+          },
+          {
+            "alt": "Kişinev, Moldova sokak ve seyahat atmosferi",
+            "file": "/images/cities/chisinau/chisinau-card-03.jpeg",
+            "height": 6000,
+            "pexelsId": 11557429,
+            "photographer": "Anaghan  Km",
+            "photographerUrl": "https://www.pexels.com/@anaghan-km-177642992",
+            "pexelsUrl": "https://www.pexels.com/photo/low-angle-shot-of-a-businessman-looking-away-11557429/",
+            "width": 4000
+          }
+        ]
+      }
+    },
+    {
       "city": "Cluj-Napoca",
       "country": "Romania",
       "slug": "cluj-napoca",
@@ -1052,6 +1362,192 @@
             "photographer": "Rıdvan Gülcan",
             "photographerUrl": "https://www.pexels.com/@ridvan-gulcan-264146066",
             "pexelsUrl": "https://www.pexels.com/photo/charming-view-of-cologne-cityscape-with-cathedral-35052447/",
+            "width": 4000
+          }
+        ]
+      }
+    },
+    {
+      "city": "Copenhagen",
+      "country": "Danimarka",
+      "slug": "copenhagen",
+      "updatedAt": "2026-03-07T20:59:53.462Z",
+      "variants": {
+        "wide": [
+          {
+            "alt": "Copenhagen, Danimarka skyline görünümü",
+            "file": "/images/cities/copenhagen/copenhagen-wide-01.jpeg",
+            "height": 4000,
+            "pexelsId": 11064476,
+            "photographer": "Pham Ngoc Anh",
+            "photographerUrl": "https://www.pexels.com/@pham-ngoc-anh-170983008",
+            "pexelsUrl": "https://www.pexels.com/photo/view-of-a-waterfront-11064476/",
+            "width": 6000
+          },
+          {
+            "alt": "Copenhagen, Danimarka skyline görünümü",
+            "file": "/images/cities/copenhagen/copenhagen-wide-02.jpeg",
+            "height": 4640,
+            "pexelsId": 31106238,
+            "photographer": "Efrem  Efre",
+            "photographerUrl": "https://www.pexels.com/@efrem-efre-2786187",
+            "pexelsUrl": "https://www.pexels.com/photo/scenic-view-of-nyhavn-harbor-in-copenhagen-31106238/",
+            "width": 6960
+          }
+        ],
+        "card": [
+          {
+            "alt": "Copenhagen, Danimarka sokak ve seyahat atmosferi",
+            "file": "/images/cities/copenhagen/copenhagen-card-01.jpeg",
+            "height": 6960,
+            "pexelsId": 31249377,
+            "photographer": "Efrem  Efre",
+            "photographerUrl": "https://www.pexels.com/@efrem-efre-2786187",
+            "pexelsUrl": "https://www.pexels.com/photo/copenhagen-red-building-with-pedestrian-31249377/",
+            "width": 4640
+          },
+          {
+            "alt": "Copenhagen, Danimarka sokak ve seyahat atmosferi",
+            "file": "/images/cities/copenhagen/copenhagen-card-02.jpeg",
+            "height": 6960,
+            "pexelsId": 31678850,
+            "photographer": "Efrem  Efre",
+            "photographerUrl": "https://www.pexels.com/@efrem-efre-2786187",
+            "pexelsUrl": "https://www.pexels.com/photo/colorful-nyhavn-street-in-copenhagen-denmark-31678850/",
+            "width": 4640
+          },
+          {
+            "alt": "Copenhagen, Danimarka sokak ve seyahat atmosferi",
+            "file": "/images/cities/copenhagen/copenhagen-card-03.jpeg",
+            "height": 6960,
+            "pexelsId": 31572850,
+            "photographer": "Efrem  Efre",
+            "photographerUrl": "https://www.pexels.com/@efrem-efre-2786187",
+            "pexelsUrl": "https://www.pexels.com/photo/vibrant-yellow-building-in-nyhavn-copenhagen-31572850/",
+            "width": 4640
+          }
+        ]
+      }
+    },
+    {
+      "city": "Dammam",
+      "country": "Suudi Arabistan",
+      "slug": "dammam",
+      "updatedAt": "2026-03-07T20:59:59.140Z",
+      "variants": {
+        "wide": [
+          {
+            "alt": "Dammam, Suudi Arabistan skyline görünümü",
+            "file": "/images/cities/dammam/dammam-wide-01.jpeg",
+            "height": 5067,
+            "pexelsId": 7252277,
+            "photographer": "Kevin Villaruz",
+            "photographerUrl": "https://www.pexels.com/@kevinvillaruz",
+            "pexelsUrl": "https://www.pexels.com/photo/aerial-view-of-city-buildings-7252277/",
+            "width": 7600
+          },
+          {
+            "alt": "Dammam, Suudi Arabistan skyline görünümü",
+            "file": "/images/cities/dammam/dammam-wide-02.jpeg",
+            "height": 4000,
+            "pexelsId": 10742619,
+            "photographer": "Pareekshith Indeever",
+            "photographerUrl": "https://www.pexels.com/@pareekshith-indeever-155333695",
+            "pexelsUrl": "https://www.pexels.com/photo/city-skyline-under-blue-sky-10742619/",
+            "width": 6000
+          }
+        ],
+        "card": [
+          {
+            "alt": "Dammam, Suudi Arabistan kıyı ve seyahat atmosferi",
+            "file": "/images/cities/dammam/dammam-card-01.jpeg",
+            "height": 6240,
+            "pexelsId": 16895822,
+            "photographer": "Bryan Javier",
+            "photographerUrl": "https://www.pexels.com/@bryanhave",
+            "pexelsUrl": "https://www.pexels.com/photo/reflection-of-man-riding-bike-in-puddle-at-dusk-16895822/",
+            "width": 4160
+          },
+          {
+            "alt": "Dammam, Suudi Arabistan kıyı ve seyahat atmosferi",
+            "file": "/images/cities/dammam/dammam-card-02.jpeg",
+            "height": 6240,
+            "pexelsId": 16854061,
+            "photographer": "Bryan Javier",
+            "photographerUrl": "https://www.pexels.com/@bryanhave",
+            "pexelsUrl": "https://www.pexels.com/photo/cat-lying-on-car-16854061/",
+            "width": 4160
+          },
+          {
+            "alt": "Dammam, Suudi Arabistan kıyı ve seyahat atmosferi",
+            "file": "/images/cities/dammam/dammam-card-03.jpeg",
+            "height": 6240,
+            "pexelsId": 16854062,
+            "photographer": "Bryan Javier",
+            "photographerUrl": "https://www.pexels.com/@bryanhave",
+            "pexelsUrl": "https://www.pexels.com/photo/cyclist-in-the-park-by-the-river-16854062/",
+            "width": 4160
+          }
+        ]
+      }
+    },
+    {
+      "city": "Denizli",
+      "country": "Türkiye",
+      "slug": "denizli",
+      "updatedAt": "2026-03-07T22:11:04.792Z",
+      "variants": {
+        "wide": [
+          {
+            "alt": "Denizli, Türkiye skyline görünümü",
+            "file": "/images/cities/denizli/denizli-wide-01.jpeg",
+            "height": 4000,
+            "pexelsId": 15922603,
+            "photographer": "Sevil Mert",
+            "photographerUrl": "https://www.pexels.com/@sevil-mert-486639409",
+            "pexelsUrl": "https://www.pexels.com/photo/denizli-gondola-aerial-lift-in-turkey-15922603/",
+            "width": 6000
+          },
+          {
+            "alt": "Denizli, Türkiye skyline görünümü",
+            "file": "/images/cities/denizli/denizli-wide-02.jpeg",
+            "height": 4000,
+            "pexelsId": 30053870,
+            "photographer": "Mert Erol",
+            "photographerUrl": "https://www.pexels.com/@mert-erol-443969477",
+            "pexelsUrl": "https://www.pexels.com/photo/majestic-sunlit-mountain-peak-at-sunset-30053870/",
+            "width": 6000
+          }
+        ],
+        "card": [
+          {
+            "alt": "Denizli, Türkiye sokak ve seyahat atmosferi",
+            "file": "/images/cities/denizli/denizli-card-01.jpeg",
+            "height": 8000,
+            "pexelsId": 15357671,
+            "photographer": "Muharrem Alper",
+            "photographerUrl": "https://www.pexels.com/@muharrem-alper-428087426",
+            "pexelsUrl": "https://www.pexels.com/photo/windows-and-walls-of-building-15357671/",
+            "width": 6000
+          },
+          {
+            "alt": "Denizli, Türkiye sokak ve seyahat atmosferi",
+            "file": "/images/cities/denizli/denizli-card-02.jpeg",
+            "height": 6000,
+            "pexelsId": 18960204,
+            "photographer": "Zeynep Gül Ceylan",
+            "photographerUrl": "https://www.pexels.com/@zeynep-gul-ceylan-753067026",
+            "pexelsUrl": "https://www.pexels.com/photo/a-man-with-balloons-standing-in-the-middle-of-a-shopping-center-18960204/",
+            "width": 4000
+          },
+          {
+            "alt": "Denizli, Türkiye sokak ve seyahat atmosferi",
+            "file": "/images/cities/denizli/denizli-card-03.jpeg",
+            "height": 6000,
+            "pexelsId": 12259542,
+            "photographer": "Berkant .",
+            "photographerUrl": "https://www.pexels.com/@berkant",
+            "pexelsUrl": "https://www.pexels.com/photo/barrow-road-between-houses-12259542/",
             "width": 4000
           }
         ]
@@ -1244,6 +1740,130 @@
       }
     },
     {
+      "city": "Duşanbe",
+      "country": "Tacikistan",
+      "slug": "dushanbe",
+      "updatedAt": "2026-03-07T22:11:08.156Z",
+      "variants": {
+        "wide": [
+          {
+            "alt": "Duşanbe, Tacikistan skyline görünümü",
+            "file": "/images/cities/dushanbe/dushanbe-wide-01.jpeg",
+            "height": 4160,
+            "pexelsId": 18719794,
+            "photographer": "ZUMRAD NORMATOVA",
+            "photographerUrl": "https://www.pexels.com/@zumrad-normatova-3352466",
+            "pexelsUrl": "https://www.pexels.com/photo/dark-mountain-landscape-at-dawn-18719794/",
+            "width": 6240
+          },
+          {
+            "alt": "Duşanbe, Tacikistan skyline görünümü",
+            "file": "/images/cities/dushanbe/dushanbe-wide-02.jpeg",
+            "height": 4473,
+            "pexelsId": 9120578,
+            "photographer": "Frank He",
+            "photographerUrl": "https://www.pexels.com/@frank-he-69424754",
+            "pexelsUrl": "https://www.pexels.com/photo/white-car-on-dirt-road-near-snow-capped-mountains-9120578/",
+            "width": 7952
+          }
+        ],
+        "card": [
+          {
+            "alt": "Duşanbe, Tacikistan sokak ve seyahat atmosferi",
+            "file": "/images/cities/dushanbe/dushanbe-card-01.jpeg",
+            "height": 6000,
+            "pexelsId": 13412718,
+            "photographer": "che YU",
+            "photographerUrl": "https://www.pexels.com/@che-yu-297995520",
+            "pexelsUrl": "https://www.pexels.com/photo/traffic-jam-on-a-city-13412718/",
+            "width": 4000
+          },
+          {
+            "alt": "Duşanbe, Tacikistan sokak ve seyahat atmosferi",
+            "file": "/images/cities/dushanbe/dushanbe-card-02.jpeg",
+            "height": 6000,
+            "pexelsId": 13412726,
+            "photographer": "che YU",
+            "photographerUrl": "https://www.pexels.com/@che-yu-297995520",
+            "pexelsUrl": "https://www.pexels.com/photo/stores-and-signages-in-an-alley-13412726/",
+            "width": 4000
+          },
+          {
+            "alt": "Duşanbe, Tacikistan sokak ve seyahat atmosferi",
+            "file": "/images/cities/dushanbe/dushanbe-card-03.jpeg",
+            "height": 6000,
+            "pexelsId": 13412721,
+            "photographer": "che YU",
+            "photographerUrl": "https://www.pexels.com/@che-yu-297995520",
+            "pexelsUrl": "https://www.pexels.com/photo/shallow-focus-photo-of-a-person-s-hand-wearing-wristwatch-13412721/",
+            "width": 4000
+          }
+        ]
+      }
+    },
+    {
+      "city": "Düsseldorf",
+      "country": "Almanya",
+      "slug": "dusseldorf",
+      "updatedAt": "2026-03-07T21:32:15.405Z",
+      "variants": {
+        "wide": [
+          {
+            "alt": "Düsseldorf, Almanya skyline görünümü",
+            "file": "/images/cities/dusseldorf/dusseldorf-wide-01.jpeg",
+            "height": 4562,
+            "pexelsId": 5576607,
+            "photographer": "Eckhard Leifert",
+            "photographerUrl": "https://www.pexels.com/@eckhard-leifert-3755364",
+            "pexelsUrl": "https://www.pexels.com/photo/monochrome-photo-of-suspension-bridge-5576607/",
+            "width": 7434
+          },
+          {
+            "alt": "Düsseldorf, Almanya skyline görünümü",
+            "file": "/images/cities/dusseldorf/dusseldorf-wide-02.jpeg",
+            "height": 7980,
+            "pexelsId": 33476713,
+            "photographer": "Phalgunn Maharishi",
+            "photographerUrl": "https://www.pexels.com/@phalgunnmaharishi",
+            "pexelsUrl": "https://www.pexels.com/photo/dusseldorf-skyline-with-rhine-tower-and-bridge-33476713/",
+            "width": 11968
+          }
+        ],
+        "card": [
+          {
+            "alt": "Düsseldorf, Almanya tarihi sokak atmosferi",
+            "file": "/images/cities/dusseldorf/dusseldorf-card-01.jpeg",
+            "height": 6864,
+            "pexelsId": 20435030,
+            "photographer": "Melike  B",
+            "photographerUrl": "https://www.pexels.com/@mlkbnl",
+            "pexelsUrl": "https://www.pexels.com/photo/bike-by-railing-on-bank-of-river-in-city-20435030/",
+            "width": 5152
+          },
+          {
+            "alt": "Düsseldorf, Almanya tarihi sokak atmosferi",
+            "file": "/images/cities/dusseldorf/dusseldorf-card-02.jpeg",
+            "height": 6240,
+            "pexelsId": 35316560,
+            "photographer": "Tuğba Sarıtaş",
+            "photographerUrl": "https://www.pexels.com/@filiamariss",
+            "pexelsUrl": "https://www.pexels.com/photo/historic-fountain-and-statue-in-winter-street-scene-35316560/",
+            "width": 4160
+          },
+          {
+            "alt": "Düsseldorf, Almanya tarihi sokak atmosferi",
+            "file": "/images/cities/dusseldorf/dusseldorf-card-03.jpeg",
+            "height": 6713,
+            "pexelsId": 34433276,
+            "photographer": "photohunter_esi",
+            "photographerUrl": "https://www.pexels.com/@photohunter_esi-137434898",
+            "pexelsUrl": "https://www.pexels.com/photo/classic-german-architecture-in-dusseldorf-34433276/",
+            "width": 4475
+          }
+        ]
+      }
+    },
+    {
       "city": "Edinburgh",
       "country": "United Kingdom",
       "slug": "edinburgh",
@@ -1368,6 +1988,130 @@
       }
     },
     {
+      "city": "Geneva",
+      "country": "İsviçre",
+      "slug": "geneva",
+      "updatedAt": "2026-03-07T21:32:21.676Z",
+      "variants": {
+        "wide": [
+          {
+            "alt": "Geneva, İsviçre skyline görünümü",
+            "file": "/images/cities/geneva/geneva-wide-01.jpeg",
+            "height": 4000,
+            "pexelsId": 17108143,
+            "photographer": "ZongJun Xie",
+            "photographerUrl": "https://www.pexels.com/@zongjun-xie-173189782",
+            "pexelsUrl": "https://www.pexels.com/photo/ship-on-shore-in-city-17108143/",
+            "width": 6000
+          },
+          {
+            "alt": "Geneva, İsviçre skyline görünümü",
+            "file": "/images/cities/geneva/geneva-wide-02.jpeg",
+            "height": 4480,
+            "pexelsId": 32980055,
+            "photographer": "Ryan Klaus",
+            "photographerUrl": "https://www.pexels.com/@ryank",
+            "pexelsUrl": "https://www.pexels.com/photo/scenic-lake-geneva-with-jet-d-eau-and-ferris-wheel-32980055/",
+            "width": 6720
+          }
+        ],
+        "card": [
+          {
+            "alt": "Geneva, İsviçre tarihi sokak atmosferi",
+            "file": "/images/cities/geneva/geneva-card-01.jpeg",
+            "height": 6603,
+            "pexelsId": 34391291,
+            "photographer": "WASSIM AHMED",
+            "photographerUrl": "https://www.pexels.com/@wassimahmed",
+            "pexelsUrl": "https://www.pexels.com/photo/charming-street-scene-in-old-town-geneva-34391291/",
+            "width": 4402
+          },
+          {
+            "alt": "Geneva, İsviçre tarihi sokak atmosferi",
+            "file": "/images/cities/geneva/geneva-card-02.jpeg",
+            "height": 6371,
+            "pexelsId": 34391313,
+            "photographer": "WASSIM AHMED",
+            "photographerUrl": "https://www.pexels.com/@wassimahmed",
+            "pexelsUrl": "https://www.pexels.com/photo/ornate-wooden-doorway-in-historic-geneve-34391313/",
+            "width": 4247
+          },
+          {
+            "alt": "Geneva, İsviçre tarihi sokak atmosferi",
+            "file": "/images/cities/geneva/geneva-card-03.jpeg",
+            "height": 6479,
+            "pexelsId": 34391310,
+            "photographer": "WASSIM AHMED",
+            "photographerUrl": "https://www.pexels.com/@wassimahmed",
+            "pexelsUrl": "https://www.pexels.com/photo/historic-courtyard-in-geneva-s-old-town-34391310/",
+            "width": 4319
+          }
+        ]
+      }
+    },
+    {
+      "city": "Göteborg",
+      "country": "İsveç",
+      "slug": "goteborg",
+      "updatedAt": "2026-03-07T21:00:01.806Z",
+      "variants": {
+        "wide": [
+          {
+            "alt": "Göteborg, İsveç su kıyısı şehir görünümü",
+            "file": "/images/cities/goteborg/goteborg-wide-01.jpeg",
+            "height": 4016,
+            "pexelsId": 417298,
+            "photographer": "Pixabay",
+            "photographerUrl": "https://www.pexels.com/@pixabay",
+            "pexelsUrl": "https://www.pexels.com/photo/structure-scenery-during-nighttime-417298/",
+            "width": 6016
+          },
+          {
+            "alt": "Göteborg, İsveç su kıyısı şehir görünümü",
+            "file": "/images/cities/goteborg/goteborg-wide-02.jpeg",
+            "height": 4640,
+            "pexelsId": 31304427,
+            "photographer": "Efrem  Efre",
+            "photographerUrl": "https://www.pexels.com/@efrem-efre-2786187",
+            "pexelsUrl": "https://www.pexels.com/photo/illuminated-alvsborg-bridge-at-night-in-gothenburg-31304427/",
+            "width": 6960
+          }
+        ],
+        "card": [
+          {
+            "alt": "Göteborg, İsveç kıyı ve seyahat atmosferi",
+            "file": "/images/cities/goteborg/goteborg-card-01.jpeg",
+            "height": 6960,
+            "pexelsId": 31217934,
+            "photographer": "Efrem  Efre",
+            "photographerUrl": "https://www.pexels.com/@efrem-efre-2786187",
+            "pexelsUrl": "https://www.pexels.com/photo/black-and-white-gothenburg-urban-skyline-31217934/",
+            "width": 4640
+          },
+          {
+            "alt": "Göteborg, İsveç kıyı ve seyahat atmosferi",
+            "file": "/images/cities/goteborg/goteborg-card-02.jpeg",
+            "height": 6960,
+            "pexelsId": 19544923,
+            "photographer": "Efrem  Efre",
+            "photographerUrl": "https://www.pexels.com/@efrem-efre-2786187",
+            "pexelsUrl": "https://www.pexels.com/photo/profilhotels-opera-building-in-gothenburg-sweden-19544923/",
+            "width": 4640
+          },
+          {
+            "alt": "Göteborg, İsveç kıyı ve seyahat atmosferi",
+            "file": "/images/cities/goteborg/goteborg-card-03.jpeg",
+            "height": 6960,
+            "pexelsId": 29593683,
+            "photographer": "Efrem  Efre",
+            "photographerUrl": "https://www.pexels.com/@efrem-efre-2786187",
+            "pexelsUrl": "https://www.pexels.com/photo/charming-street-with-festive-decor-in-gothenburg-29593683/",
+            "width": 4640
+          }
+        ]
+      }
+    },
+    {
       "city": "Hamburg",
       "country": "Germany",
       "slug": "hamburg",
@@ -1425,6 +2169,192 @@
             "photographerUrl": "https://www.pexels.com/@filiamariss",
             "pexelsUrl": "https://www.pexels.com/photo/historic-hamburg-city-hall-reflected-in-alster-river-31588091/",
             "width": 4160
+          }
+        ]
+      }
+    },
+    {
+      "city": "Helsinki",
+      "country": "Finlandiya",
+      "slug": "helsinki",
+      "updatedAt": "2026-03-07T21:00:07.566Z",
+      "variants": {
+        "wide": [
+          {
+            "alt": "Helsinki, Finlandiya su kıyısı şehir görünümü",
+            "file": "/images/cities/helsinki/helsinki-wide-01.jpeg",
+            "height": 5152,
+            "pexelsId": 32978290,
+            "photographer": "Bob Jenkin",
+            "photographerUrl": "https://www.pexels.com/@bob-jenkin-2007649943",
+            "pexelsUrl": "https://www.pexels.com/photo/rollerblading-along-helsinki-waterfront-32978290/",
+            "width": 7720
+          },
+          {
+            "alt": "Helsinki, Finlandiya su kıyısı şehir görünümü",
+            "file": "/images/cities/helsinki/helsinki-wide-02.jpeg",
+            "height": 5464,
+            "pexelsId": 28428252,
+            "photographer": "Laura Lumimaa",
+            "photographerUrl": "https://www.pexels.com/@laura-lumimaa-1119727985",
+            "pexelsUrl": "https://www.pexels.com/photo/helsinki-august-2024-28428252/",
+            "width": 8192
+          }
+        ],
+        "card": [
+          {
+            "alt": "Helsinki, Finlandiya sokak ve seyahat atmosferi",
+            "file": "/images/cities/helsinki/helsinki-card-01.jpeg",
+            "height": 6328,
+            "pexelsId": 29120903,
+            "photographer": "José Noel Marenco",
+            "photographerUrl": "https://www.pexels.com/@jose-noel-marenco-536428529",
+            "pexelsUrl": "https://www.pexels.com/photo/woman-walking-near-helsinki-ferris-wheel-29120903/",
+            "width": 4219
+          },
+          {
+            "alt": "Helsinki, Finlandiya sokak ve seyahat atmosferi",
+            "file": "/images/cities/helsinki/helsinki-card-02.jpeg",
+            "height": 7280,
+            "pexelsId": 31758970,
+            "photographer": "Ilya B",
+            "photographerUrl": "https://www.pexels.com/@bidbtc",
+            "pexelsUrl": "https://www.pexels.com/photo/evening-street-scene-in-helsinki-finland-31758970/",
+            "width": 5464
+          },
+          {
+            "alt": "Helsinki, Finlandiya sokak ve seyahat atmosferi",
+            "file": "/images/cities/helsinki/helsinki-card-03.jpeg",
+            "height": 6960,
+            "pexelsId": 29985702,
+            "photographer": "Aleksei Pribõlovski",
+            "photographerUrl": "https://www.pexels.com/@aleksei-pribolovski-258450633",
+            "pexelsUrl": "https://www.pexels.com/photo/helsinki-winter-street-with-tram-and-lights-29985702/",
+            "width": 4640
+          }
+        ]
+      }
+    },
+    {
+      "city": "Kandiye",
+      "country": "Yunanistan",
+      "slug": "heraklion",
+      "updatedAt": "2026-03-07T22:11:12.051Z",
+      "variants": {
+        "wide": [
+          {
+            "alt": "Kandiye, Yunanistan su kıyısı şehir görünümü",
+            "file": "/images/cities/heraklion/heraklion-wide-01.jpeg",
+            "height": 4000,
+            "pexelsId": 33557913,
+            "photographer": "Charlie Jordan",
+            "photographerUrl": "https://www.pexels.com/@cjordan",
+            "pexelsUrl": "https://www.pexels.com/photo/chania-harbor-with-traditional-architecture-in-greece-33557913/",
+            "width": 6000
+          },
+          {
+            "alt": "Kandiye, Yunanistan su kıyısı şehir görünümü",
+            "file": "/images/cities/heraklion/heraklion-wide-02.jpeg",
+            "height": 4000,
+            "pexelsId": 13900836,
+            "photographer": "Pham Ngoc Anh",
+            "photographerUrl": "https://www.pexels.com/@pham-ngoc-anh-170983008",
+            "pexelsUrl": "https://www.pexels.com/photo/photo-of-a-historic-building-13900836/",
+            "width": 6000
+          }
+        ],
+        "card": [
+          {
+            "alt": "Kandiye, Yunanistan tarihi sokak atmosferi",
+            "file": "/images/cities/heraklion/heraklion-card-01.jpeg",
+            "height": 6000,
+            "pexelsId": 34785625,
+            "photographer": "Tatianaa Co",
+            "photographerUrl": "https://www.pexels.com/@tatianaa-co-564885161",
+            "pexelsUrl": "https://www.pexels.com/photo/scenic-mediterranean-coastal-architecture-34785625/",
+            "width": 4000
+          },
+          {
+            "alt": "Kandiye, Yunanistan tarihi sokak atmosferi",
+            "file": "/images/cities/heraklion/heraklion-card-02.jpeg",
+            "height": 6000,
+            "pexelsId": 20138967,
+            "photographer": "Viktoriia Kondratiuk",
+            "photographerUrl": "https://www.pexels.com/@viktoriia-kondratiuk-458099300",
+            "pexelsUrl": "https://www.pexels.com/photo/narrow-old-street-in-old-town-of-kotor-20138967/",
+            "width": 4000
+          },
+          {
+            "alt": "Kandiye, Yunanistan tarihi sokak atmosferi",
+            "file": "/images/cities/heraklion/heraklion-card-03.jpeg",
+            "height": 6000,
+            "pexelsId": 15496460,
+            "photographer": "Igor Meghega",
+            "photographerUrl": "https://www.pexels.com/@igor-meghega-315695093",
+            "pexelsUrl": "https://www.pexels.com/photo/a-beautiful-architecture-of-the-old-town-of-budva-15496460/",
+            "width": 4000
+          }
+        ]
+      }
+    },
+    {
+      "city": "Hong Kong",
+      "country": "Çin Hong Kong ÖİB",
+      "slug": "hong-kong",
+      "updatedAt": "2026-03-07T21:24:17.703Z",
+      "variants": {
+        "wide": [
+          {
+            "alt": "Hong Kong, Çin Hong Kong ÖİB skyline görünümü",
+            "file": "/images/cities/hong-kong/hong-kong-wide-01.jpeg",
+            "height": 4020,
+            "pexelsId": 804563,
+            "photographer": "Nextvoyage",
+            "photographerUrl": "https://www.pexels.com/@nextvoyage",
+            "pexelsUrl": "https://www.pexels.com/photo/top-view-of-skyscrapers-804563/",
+            "width": 6022
+          },
+          {
+            "alt": "Hong Kong, Çin Hong Kong ÖİB skyline görünümü",
+            "file": "/images/cities/hong-kong/hong-kong-wide-02.jpeg",
+            "height": 4024,
+            "pexelsId": 3038813,
+            "photographer": "Ben Cheung",
+            "photographerUrl": "https://www.pexels.com/@ben-cheung-140183",
+            "pexelsUrl": "https://www.pexels.com/photo/photo-of-hong-kong-skyline-at-night-3038813/",
+            "width": 6048
+          }
+        ],
+        "card": [
+          {
+            "alt": "Hong Kong, Çin Hong Kong ÖİB sokak ve seyahat atmosferi",
+            "file": "/images/cities/hong-kong/hong-kong-card-01.jpeg",
+            "height": 9504,
+            "pexelsId": 32476654,
+            "photographer": "Ramon Linares",
+            "photographerUrl": "https://www.pexels.com/@ramon-linares-37077963",
+            "pexelsUrl": "https://www.pexels.com/photo/bustling-urban-street-in-hong-kong-32476654/",
+            "width": 6336
+          },
+          {
+            "alt": "Hong Kong, Çin Hong Kong ÖİB sokak ve seyahat atmosferi",
+            "file": "/images/cities/hong-kong/hong-kong-card-02.jpeg",
+            "height": 6500,
+            "pexelsId": 34945427,
+            "photographer": "Tim OBrien",
+            "photographerUrl": "https://www.pexels.com/@tim-obrien-1343101770",
+            "pexelsUrl": "https://www.pexels.com/photo/vibrant-street-scene-with-hong-kong-taxi-34945427/",
+            "width": 5131
+          },
+          {
+            "alt": "Hong Kong, Çin Hong Kong ÖİB sokak ve seyahat atmosferi",
+            "file": "/images/cities/hong-kong/hong-kong-card-03.jpeg",
+            "height": 9016,
+            "pexelsId": 35486705,
+            "photographer": "Alex Ning",
+            "photographerUrl": "https://www.pexels.com/@alex-ning-523843601",
+            "pexelsUrl": "https://www.pexels.com/photo/iconic-hong-kong-tram-on-urban-street-35486705/",
+            "width": 6011
           }
         ]
       }
@@ -1549,6 +2479,192 @@
             "photographerUrl": "https://www.pexels.com/@bengisu-dalkinc-2155078438",
             "pexelsUrl": "https://www.pexels.com/photo/historic-architecture-in-izmir-during-sunset-33823028/",
             "width": 4000
+          }
+        ]
+      }
+    },
+    {
+      "city": "Jeddah",
+      "country": "Suudi Arabistan",
+      "slug": "jeddah",
+      "updatedAt": "2026-03-07T21:00:21.339Z",
+      "variants": {
+        "wide": [
+          {
+            "alt": "Jeddah, Suudi Arabistan su kıyısı şehir görünümü",
+            "file": "/images/cities/jeddah/jeddah-wide-01.jpeg",
+            "height": 4000,
+            "pexelsId": 20755938,
+            "photographer": "Ali  Alghamdi",
+            "photographerUrl": "https://www.pexels.com/@ali-alghamdi-1082997075",
+            "pexelsUrl": "https://www.pexels.com/photo/luxurious-ritz-carlton-jeddah-hotel-20755938/",
+            "width": 6000
+          },
+          {
+            "alt": "Jeddah, Suudi Arabistan su kıyısı şehir görünümü",
+            "file": "/images/cities/jeddah/jeddah-wide-02.jpeg",
+            "height": 4160,
+            "pexelsId": 28558770,
+            "photographer": "abdullah alallah",
+            "photographerUrl": "https://www.pexels.com/@abdullah-alallah-314142096",
+            "pexelsUrl": "https://www.pexels.com/photo/jeddah-historical-architecture-in-sunlight-28558770/",
+            "width": 6240
+          }
+        ],
+        "card": [
+          {
+            "alt": "Jeddah, Suudi Arabistan tarihi sokak atmosferi",
+            "file": "/images/cities/jeddah/jeddah-card-01.jpeg",
+            "height": 6240,
+            "pexelsId": 28558775,
+            "photographer": "abdullah alallah",
+            "photographerUrl": "https://www.pexels.com/@abdullah-alallah-314142096",
+            "pexelsUrl": "https://www.pexels.com/photo/historical-architecture-and-saudi-culture-in-jeddah-28558775/",
+            "width": 4160
+          },
+          {
+            "alt": "Jeddah, Suudi Arabistan tarihi sokak atmosferi",
+            "file": "/images/cities/jeddah/jeddah-card-02.jpeg",
+            "height": 5712,
+            "pexelsId": 35017679,
+            "photographer": "Md Amir Umar",
+            "photographerUrl": "https://www.pexels.com/@mdamirumar",
+            "pexelsUrl": "https://www.pexels.com/photo/charming-traditional-cafe-in-jeddah-s-historic-al-balad-35017679/",
+            "width": 4284
+          },
+          {
+            "alt": "Jeddah, Suudi Arabistan tarihi sokak atmosferi",
+            "file": "/images/cities/jeddah/jeddah-card-03.jpeg",
+            "height": 6240,
+            "pexelsId": 28506254,
+            "photographer": "abdullah alallah",
+            "photographerUrl": "https://www.pexels.com/@abdullah-alallah-314142096",
+            "pexelsUrl": "https://www.pexels.com/photo/historic-architecture-in-al-balad-jeddah-28506254/",
+            "width": 4160
+          }
+        ]
+      }
+    },
+    {
+      "city": "Kayseri",
+      "country": "Türkiye",
+      "slug": "kayseri",
+      "updatedAt": "2026-03-07T21:32:34.348Z",
+      "variants": {
+        "wide": [
+          {
+            "alt": "Kayseri, Türkiye skyline görünümü",
+            "file": "/images/cities/kayseri/kayseri-wide-01.jpeg",
+            "height": 4199,
+            "pexelsId": 26700310,
+            "photographer": "Furkan Elveren",
+            "photographerUrl": "https://www.pexels.com/@furkanelveren",
+            "pexelsUrl": "https://www.pexels.com/photo/silhouette-of-man-in-cowboy-hat-sitting-on-horse-26700310/",
+            "width": 7000
+          },
+          {
+            "alt": "Kayseri, Türkiye skyline görünümü",
+            "file": "/images/cities/kayseri/kayseri-wide-02.jpeg",
+            "height": 4107,
+            "pexelsId": 33273176,
+            "photographer": "Yaşar Başkurt",
+            "photographerUrl": "https://www.pexels.com/@yasar-baskurt-706180077",
+            "pexelsUrl": "https://www.pexels.com/photo/entrance-of-kayseri-archaeological-museum-in-turkey-33273176/",
+            "width": 6161
+          }
+        ],
+        "card": [
+          {
+            "alt": "Kayseri, Türkiye sokak ve seyahat atmosferi",
+            "file": "/images/cities/kayseri/kayseri-card-01.jpeg",
+            "height": 6240,
+            "pexelsId": 13247092,
+            "photographer": "Ali Ramazan Çiftçi",
+            "photographerUrl": "https://www.pexels.com/@ali-ramazan-ciftci-82252581",
+            "pexelsUrl": "https://www.pexels.com/photo/information-signs-in-city-13247092/",
+            "width": 4160
+          },
+          {
+            "alt": "Kayseri, Türkiye sokak ve seyahat atmosferi",
+            "file": "/images/cities/kayseri/kayseri-card-02.jpeg",
+            "height": 8064,
+            "pexelsId": 35828552,
+            "photographer": "Osman Arabacı",
+            "photographerUrl": "https://www.pexels.com/@osmanarabaciart",
+            "pexelsUrl": "https://www.pexels.com/photo/aerial-winter-view-of-kayseri-turkey-s-snow-covered-cityscape-35828552/",
+            "width": 6048
+          },
+          {
+            "alt": "Kayseri, Türkiye sokak ve seyahat atmosferi",
+            "file": "/images/cities/kayseri/kayseri-card-03.jpeg",
+            "height": 6000,
+            "pexelsId": 13313650,
+            "photographer": "Zeynep Sude  Emek",
+            "photographerUrl": "https://www.pexels.com/@zeynep-sude-emek-193601188",
+            "pexelsUrl": "https://www.pexels.com/photo/a-woman-taking-picture-using-a-camera-13313650/",
+            "width": 4000
+          }
+        ]
+      }
+    },
+    {
+      "city": "Konya",
+      "country": "Türkiye",
+      "slug": "konya",
+      "updatedAt": "2026-03-07T21:32:39.744Z",
+      "variants": {
+        "wide": [
+          {
+            "alt": "Konya, Türkiye skyline görünümü",
+            "file": "/images/cities/konya/konya-wide-01.jpeg",
+            "height": 4000,
+            "pexelsId": 12840440,
+            "photographer": "Berat BAKI",
+            "photographerUrl": "https://www.pexels.com/@beratinarsivi",
+            "pexelsUrl": "https://www.pexels.com/photo/melike-hatun-mosque-ankara-turkey-12840440/",
+            "width": 6000
+          },
+          {
+            "alt": "Konya, Türkiye skyline görünümü",
+            "file": "/images/cities/konya/konya-wide-02.jpeg",
+            "height": 4160,
+            "pexelsId": 30802445,
+            "photographer": "İsa Kılavuzoğlu",
+            "photographerUrl": "https://www.pexels.com/@i-sa-kilavuzoglu-2147500545",
+            "pexelsUrl": "https://www.pexels.com/photo/historic-mevlana-museum-in-konya-turkey-30802445/",
+            "width": 6240
+          }
+        ],
+        "card": [
+          {
+            "alt": "Konya, Türkiye şehir ve seyahat atmosferi",
+            "file": "/images/cities/konya/konya-card-01.jpeg",
+            "height": 6000,
+            "pexelsId": 20683672,
+            "photographer": "Talha Aytan",
+            "photographerUrl": "https://www.pexels.com/@talhaytan",
+            "pexelsUrl": "https://www.pexels.com/photo/train-riding-on-track-on-railway-station-20683672/",
+            "width": 4000
+          },
+          {
+            "alt": "Konya, Türkiye şehir ve seyahat atmosferi",
+            "file": "/images/cities/konya/konya-card-02.jpeg",
+            "height": 6493,
+            "pexelsId": 35564011,
+            "photographer": "A.Selim Batur",
+            "photographerUrl": "https://www.pexels.com/@selimadreamer",
+            "pexelsUrl": "https://www.pexels.com/photo/night-view-of-the-mevlana-museum-in-konya-35564011/",
+            "width": 4329
+          },
+          {
+            "alt": "Konya, Türkiye şehir ve seyahat atmosferi",
+            "file": "/images/cities/konya/konya-card-03.jpeg",
+            "height": 6240,
+            "pexelsId": 20869817,
+            "photographer": "Necati Ömer Karpuzoğlu",
+            "photographerUrl": "https://www.pexels.com/@necatiomerk",
+            "pexelsUrl": "https://www.pexels.com/photo/exterior-of-the-mevlana-museum-in-konya-20869817/",
+            "width": 4160
           }
         ]
       }
@@ -1797,6 +2913,68 @@
             "photographerUrl": "https://www.pexels.com/@naimish17",
             "pexelsUrl": "https://www.pexels.com/photo/iconic-yellow-tram-on-lisbon-s-alfama-street-29743114/",
             "width": 4000
+          }
+        ]
+      }
+    },
+    {
+      "city": "Ljubljana",
+      "country": "Slovenya",
+      "slug": "ljubljana",
+      "updatedAt": "2026-03-07T22:11:16.916Z",
+      "variants": {
+        "wide": [
+          {
+            "alt": "Ljubljana, Slovenya skyline görünümü",
+            "file": "/images/cities/ljubljana/ljubljana-wide-01.jpeg",
+            "height": 4016,
+            "pexelsId": 16195882,
+            "photographer": "Tilen Kermavner",
+            "photographerUrl": "https://www.pexels.com/@tilen-kermavner-360410682",
+            "pexelsUrl": "https://www.pexels.com/photo/illuminated-city-at-night-16195882/",
+            "width": 6016
+          },
+          {
+            "alt": "Ljubljana, Slovenya skyline görünümü",
+            "file": "/images/cities/ljubljana/ljubljana-wide-02.jpeg",
+            "height": 4000,
+            "pexelsId": 6594360,
+            "photographer": "detait",
+            "photographerUrl": "https://www.pexels.com/@detait",
+            "pexelsUrl": "https://www.pexels.com/photo/panorama-of-ljubljana-old-town-with-a-castle-on-a-hill-6594360/",
+            "width": 6000
+          }
+        ],
+        "card": [
+          {
+            "alt": "Ljubljana, Slovenya tarihi sokak atmosferi",
+            "file": "/images/cities/ljubljana/ljubljana-card-01.jpeg",
+            "height": 6000,
+            "pexelsId": 29611344,
+            "photographer": "Laura  Meinhardt",
+            "photographerUrl": "https://www.pexels.com/@leefinvrede",
+            "pexelsUrl": "https://www.pexels.com/photo/charming-building-in-ljubljana-with-lush-ivy-29611344/",
+            "width": 4000
+          },
+          {
+            "alt": "Ljubljana, Slovenya tarihi sokak atmosferi",
+            "file": "/images/cities/ljubljana/ljubljana-card-02.jpeg",
+            "height": 6000,
+            "pexelsId": 11003402,
+            "photographer": "Pham Ngoc Anh",
+            "photographerUrl": "https://www.pexels.com/@pham-ngoc-anh-170983008",
+            "pexelsUrl": "https://www.pexels.com/photo/people-on-street-in-town-11003402/",
+            "width": 4000
+          },
+          {
+            "alt": "Ljubljana, Slovenya tarihi sokak atmosferi",
+            "file": "/images/cities/ljubljana/ljubljana-card-03.jpeg",
+            "height": 7008,
+            "pexelsId": 33022037,
+            "photographer": "Petar Avramoski",
+            "photographerUrl": "https://www.pexels.com/@ernesto",
+            "pexelsUrl": "https://www.pexels.com/photo/street-scene-in-ljubljana-with-castle-view-33022037/",
+            "width": 4672
           }
         ]
       }
@@ -2360,6 +3538,68 @@
       }
     },
     {
+      "city": "Narita",
+      "country": "Japonya",
+      "slug": "narita",
+      "updatedAt": "2026-03-07T21:24:23.998Z",
+      "variants": {
+        "wide": [
+          {
+            "alt": "Narita, Japonya skyline görünümü",
+            "file": "/images/cities/narita/narita-wide-01.jpeg",
+            "height": 5304,
+            "pexelsId": 11553022,
+            "photographer": "Afif Ramdhasuma",
+            "photographerUrl": "https://www.pexels.com/@javaistan",
+            "pexelsUrl": "https://www.pexels.com/photo/japan-airlines-parked-on-airport-11553022/",
+            "width": 7952
+          },
+          {
+            "alt": "Narita, Japonya skyline görünümü",
+            "file": "/images/cities/narita/narita-wide-02.jpeg",
+            "height": 5504,
+            "pexelsId": 31962832,
+            "photographer": "Guohua Song",
+            "photographerUrl": "https://www.pexels.com/@railgunbreaker",
+            "pexelsUrl": "https://www.pexels.com/photo/ana-jet-taxiing-on-airport-runway-31962832/",
+            "width": 8256
+          }
+        ],
+        "card": [
+          {
+            "alt": "Narita, Japonya sokak ve seyahat atmosferi",
+            "file": "/images/cities/narita/narita-card-01.jpeg",
+            "height": 6000,
+            "pexelsId": 6225553,
+            "photographer": "Eva Bronzini",
+            "photographerUrl": "https://www.pexels.com/@eva-bronzini",
+            "pexelsUrl": "https://www.pexels.com/photo/japanese-traditional-tile-roof-6225553/",
+            "width": 4000
+          },
+          {
+            "alt": "Narita, Japonya sokak ve seyahat atmosferi",
+            "file": "/images/cities/narita/narita-card-02.jpeg",
+            "height": 16320,
+            "pexelsId": 31377713,
+            "photographer": "Tetrakis  Sphericon",
+            "photographerUrl": "https://www.pexels.com/@tristo",
+            "pexelsUrl": "https://www.pexels.com/photo/modern-empty-airport-terminal-with-travelator-31377713/",
+            "width": 12240
+          },
+          {
+            "alt": "Narita, Japonya sokak ve seyahat atmosferi",
+            "file": "/images/cities/narita/narita-card-03.jpeg",
+            "height": 6000,
+            "pexelsId": 6225550,
+            "photographer": "Eva Bronzini",
+            "photographerUrl": "https://www.pexels.com/@eva-bronzini",
+            "pexelsUrl": "https://www.pexels.com/photo/wooden-rooftops-of-japanese-style-buildings-6225550/",
+            "width": 4000
+          }
+        ]
+      }
+    },
+    {
       "city": "New York",
       "country": "United States",
       "slug": "new-york",
@@ -2417,6 +3657,130 @@
             "photographerUrl": "https://www.pexels.com/@benprater",
             "pexelsUrl": "https://www.pexels.com/photo/snowy-new-york-street-with-nypd-vehicle-36275923/",
             "width": 4284
+          }
+        ]
+      }
+    },
+    {
+      "city": "Newark",
+      "country": "Amerika Birleşik Devletleri",
+      "slug": "newark",
+      "updatedAt": "2026-03-07T21:24:35.614Z",
+      "variants": {
+        "wide": [
+          {
+            "alt": "Newark, Amerika Birleşik Devletleri skyline görünümü",
+            "file": "/images/cities/newark/newark-wide-01.jpeg",
+            "height": 4672,
+            "pexelsId": 32725819,
+            "photographer": "Luke Miller",
+            "photographerUrl": "https://www.pexels.com/@bylukemiller",
+            "pexelsUrl": "https://www.pexels.com/photo/close-up-of-vintage-weston-ammeter-gauge-32725819/",
+            "width": 7008
+          },
+          {
+            "alt": "Newark, Amerika Birleşik Devletleri skyline görünümü",
+            "file": "/images/cities/newark/newark-wide-02.jpeg",
+            "height": 4672,
+            "pexelsId": 32725801,
+            "photographer": "Luke Miller",
+            "photographerUrl": "https://www.pexels.com/@bylukemiller",
+            "pexelsUrl": "https://www.pexels.com/photo/close-up-of-vintage-weston-ammeter-gauge-in-machinery-32725801/",
+            "width": 7008
+          }
+        ],
+        "card": [
+          {
+            "alt": "Newark, Amerika Birleşik Devletleri şehir ve seyahat atmosferi",
+            "file": "/images/cities/newark/newark-card-01.jpeg",
+            "height": 6517,
+            "pexelsId": 35880673,
+            "photographer": "Banx Photography",
+            "photographerUrl": "https://www.pexels.com/@banx-photography-283688202",
+            "pexelsUrl": "https://www.pexels.com/photo/snowy-street-scene-in-newark-nj-winter-35880673/",
+            "width": 4345
+          },
+          {
+            "alt": "Newark, Amerika Birleşik Devletleri şehir ve seyahat atmosferi",
+            "file": "/images/cities/newark/newark-card-02.jpeg",
+            "height": 6720,
+            "pexelsId": 35880669,
+            "photographer": "Banx Photography",
+            "photographerUrl": "https://www.pexels.com/@banx-photography-283688202",
+            "pexelsUrl": "https://www.pexels.com/photo/winter-storm-in-newark-cityscape-35880669/",
+            "width": 4480
+          },
+          {
+            "alt": "Newark, Amerika Birleşik Devletleri şehir ve seyahat atmosferi",
+            "file": "/images/cities/newark/newark-card-03.jpeg",
+            "height": 6340,
+            "pexelsId": 35880674,
+            "photographer": "Banx Photography",
+            "photographerUrl": "https://www.pexels.com/@banx-photography-283688202",
+            "pexelsUrl": "https://www.pexels.com/photo/snowy-street-in-downtown-newark-during-winter-storm-35880674/",
+            "width": 4227
+          }
+        ]
+      }
+    },
+    {
+      "city": "Lefkoşa",
+      "country": "KKTC",
+      "slug": "nicosia",
+      "updatedAt": "2026-03-07T22:01:05.326Z",
+      "variants": {
+        "wide": [
+          {
+            "alt": "Lefkoşa, KKTC skyline görünümü",
+            "file": "/images/cities/nicosia/nicosia-wide-01.jpeg",
+            "height": 4000,
+            "pexelsId": 12477595,
+            "photographer": "Jo Kassis",
+            "photographerUrl": "https://www.pexels.com/@jokassis",
+            "pexelsUrl": "https://www.pexels.com/photo/a-woman-wearing-dress-walking-on-a-hallway-12477595/",
+            "width": 6000
+          },
+          {
+            "alt": "Lefkoşa, KKTC skyline görünümü",
+            "file": "/images/cities/nicosia/nicosia-wide-02.jpeg",
+            "height": 6887,
+            "pexelsId": 16164275,
+            "photographer": "Isaiah  53",
+            "photographerUrl": "https://www.pexels.com/@isaiah-53-439677884",
+            "pexelsUrl": "https://www.pexels.com/photo/footbridge-towards-grassland-16164275/",
+            "width": 9183
+          }
+        ],
+        "card": [
+          {
+            "alt": "Lefkoşa, KKTC tarihi sokak atmosferi",
+            "file": "/images/cities/nicosia/nicosia-card-01.jpeg",
+            "height": 5712,
+            "pexelsId": 32710126,
+            "photographer": "mzahid akyol",
+            "photographerUrl": "https://www.pexels.com/@mzahidakyol",
+            "pexelsUrl": "https://www.pexels.com/photo/historic-architecture-in-lefkosa-cyprus-32710126/",
+            "width": 4284
+          },
+          {
+            "alt": "Lefkoşa, KKTC tarihi sokak atmosferi",
+            "file": "/images/cities/nicosia/nicosia-card-02.jpeg",
+            "height": 5712,
+            "pexelsId": 32037397,
+            "photographer": "Atakan Kutlu",
+            "photographerUrl": "https://www.pexels.com/@atakan-kutlu-430179685",
+            "pexelsUrl": "https://www.pexels.com/photo/weathered-green-door-in-historic-nicosia-32037397/",
+            "width": 4284
+          },
+          {
+            "alt": "Lefkoşa, KKTC tarihi sokak atmosferi",
+            "file": "/images/cities/nicosia/nicosia-card-03.jpeg",
+            "height": 8384,
+            "pexelsId": 23220600,
+            "photographer": "Gaby Lopez",
+            "photographerUrl": "https://www.pexels.com/@gaby-lopez-301814849",
+            "pexelsUrl": "https://www.pexels.com/photo/facade-of-the-former-nicosia-international-airport-23220600/",
+            "width": 4714
           }
         ]
       }
@@ -2484,6 +3848,68 @@
       }
     },
     {
+      "city": "Oslo",
+      "country": "Norveç",
+      "slug": "oslo",
+      "updatedAt": "2026-03-07T21:00:25.945Z",
+      "variants": {
+        "wide": [
+          {
+            "alt": "Oslo, Norveç su kıyısı şehir görünümü",
+            "file": "/images/cities/oslo/oslo-wide-01.jpeg",
+            "height": 4024,
+            "pexelsId": 24024574,
+            "photographer": "Nils R",
+            "photographerUrl": "https://www.pexels.com/@nilsr",
+            "pexelsUrl": "https://www.pexels.com/photo/munch-museum-in-oslo-24024574/",
+            "width": 6048
+          },
+          {
+            "alt": "Oslo, Norveç su kıyısı şehir görünümü",
+            "file": "/images/cities/oslo/oslo-wide-02.jpeg",
+            "height": 4024,
+            "pexelsId": 20202718,
+            "photographer": "Meri Verbina",
+            "photographerUrl": "https://www.pexels.com/@meri-verbina-450425482",
+            "pexelsUrl": "https://www.pexels.com/photo/oslo-opera-house-operahuset-is-home-of-norwegian-national-opera-and-ballet-building-is-situated-at-head-of-oslofjord-20202718/",
+            "width": 6048
+          }
+        ],
+        "card": [
+          {
+            "alt": "Oslo, Norveç sokak ve seyahat atmosferi",
+            "file": "/images/cities/oslo/oslo-card-01.jpeg",
+            "height": 6000,
+            "pexelsId": 14643290,
+            "photographer": "Saurabh  Deshpande",
+            "photographerUrl": "https://www.pexels.com/@saurabh-deshpande-373680337",
+            "pexelsUrl": "https://www.pexels.com/photo/cobblestone-alley-in-oslo-norway-14643290/",
+            "width": 4000
+          },
+          {
+            "alt": "Oslo, Norveç sokak ve seyahat atmosferi",
+            "file": "/images/cities/oslo/oslo-card-02.jpeg",
+            "height": 6720,
+            "pexelsId": 14953690,
+            "photographer": "Ryan Klaus",
+            "photographerUrl": "https://www.pexels.com/@ryank",
+            "pexelsUrl": "https://www.pexels.com/photo/a-river-with-buildings-in-the-background-14953690/",
+            "width": 4480
+          },
+          {
+            "alt": "Oslo, Norveç sokak ve seyahat atmosferi",
+            "file": "/images/cities/oslo/oslo-card-03.jpeg",
+            "height": 6000,
+            "pexelsId": 13765341,
+            "photographer": "FEY",
+            "photographerUrl": "https://www.pexels.com/@fey-325143542",
+            "pexelsUrl": "https://www.pexels.com/photo/woman-in-jacket-in-city-13765341/",
+            "width": 4000
+          }
+        ]
+      }
+    },
+    {
       "city": "Palermo",
       "country": "Italy",
       "slug": "palermo",
@@ -2541,6 +3967,68 @@
             "photographerUrl": "https://www.pexels.com/@efrem-efre-2786187",
             "pexelsUrl": "https://www.pexels.com/photo/tower-of-church-of-st-mary-of-the-admiral-in-palermo-18511056/",
             "width": 4640
+          }
+        ]
+      }
+    },
+    {
+      "city": "Palma de Mallorca",
+      "country": "İspanya",
+      "slug": "palma-de-mallorca",
+      "updatedAt": "2026-03-07T21:32:43.893Z",
+      "variants": {
+        "wide": [
+          {
+            "alt": "Palma de Mallorca, İspanya skyline görünümü",
+            "file": "/images/cities/palma-de-mallorca/palma-de-mallorca-wide-01.jpeg",
+            "height": 4000,
+            "pexelsId": 19557571,
+            "photographer": "David Vives",
+            "photographerUrl": "https://www.pexels.com/@david-vives-1474251",
+            "pexelsUrl": "https://www.pexels.com/photo/cathedral-of-saint-mary-of-palma-at-night-19557571/",
+            "width": 6000
+          },
+          {
+            "alt": "Palma de Mallorca, İspanya skyline görünümü",
+            "file": "/images/cities/palma-de-mallorca/palma-de-mallorca-wide-02.jpeg",
+            "height": 5448,
+            "pexelsId": 32077754,
+            "photographer": "David Vives",
+            "photographerUrl": "https://www.pexels.com/@david-vives-1474251",
+            "pexelsUrl": "https://www.pexels.com/photo/majestic-palma-cathedral-in-mallorca-spain-32077754/",
+            "width": 7240
+          }
+        ],
+        "card": [
+          {
+            "alt": "Palma de Mallorca, İspanya tarihi sokak atmosferi",
+            "file": "/images/cities/palma-de-mallorca/palma-de-mallorca-card-01.jpeg",
+            "height": 6773,
+            "pexelsId": 22679695,
+            "photographer": "Wolfgang Weiser",
+            "photographerUrl": "https://www.pexels.com/@wolfgang-weiser-467045605",
+            "pexelsUrl": "https://www.pexels.com/photo/altstadtidylle-palma-22679695/",
+            "width": 4838
+          },
+          {
+            "alt": "Palma de Mallorca, İspanya tarihi sokak atmosferi",
+            "file": "/images/cities/palma-de-mallorca/palma-de-mallorca-card-02.jpeg",
+            "height": 5430,
+            "pexelsId": 31571432,
+            "photographer": "George Piskov",
+            "photographerUrl": "https://www.pexels.com/@george-piskov-289673052",
+            "pexelsUrl": "https://www.pexels.com/photo/bright-red-scooter-on-quiet-european-street-31571432/",
+            "width": 5427
+          },
+          {
+            "alt": "Palma de Mallorca, İspanya tarihi sokak atmosferi",
+            "file": "/images/cities/palma-de-mallorca/palma-de-mallorca-card-03.jpeg",
+            "height": 8388,
+            "pexelsId": 19765807,
+            "photographer": "David Vives",
+            "photographerUrl": "https://www.pexels.com/@david-vives-1474251",
+            "pexelsUrl": "https://www.pexels.com/photo/interior-of-llotja-de-palma-19765807/",
+            "width": 5904
           }
         ]
       }
@@ -2794,6 +4282,192 @@
       }
     },
     {
+      "city": "Priştine",
+      "country": "Kosova",
+      "slug": "pristina",
+      "updatedAt": "2026-03-07T22:11:22.102Z",
+      "variants": {
+        "wide": [
+          {
+            "alt": "Priştine, Kosova skyline görünümü",
+            "file": "/images/cities/pristina/pristina-wide-01.jpeg",
+            "height": 4000,
+            "pexelsId": 20257296,
+            "photographer": "Fotoğrafınruhu .",
+            "photographerUrl": "https://www.pexels.com/@fotografinruhu-301049857",
+            "pexelsUrl": "https://www.pexels.com/photo/cathedral-of-saint-mother-teresa-in-pristina-20257296/",
+            "width": 6000
+          },
+          {
+            "alt": "Priştine, Kosova skyline görünümü",
+            "file": "/images/cities/pristina/pristina-wide-02.jpeg",
+            "height": 4016,
+            "pexelsId": 21297823,
+            "photographer": "Denis Sllovinja",
+            "photographerUrl": "https://www.pexels.com/@denis-sllovinja-260504482",
+            "pexelsUrl": "https://www.pexels.com/photo/cherry-tree-blossoms-21297823/",
+            "width": 6016
+          }
+        ],
+        "card": [
+          {
+            "alt": "Priştine, Kosova sokak ve seyahat atmosferi",
+            "file": "/images/cities/pristina/pristina-card-01.jpeg",
+            "height": 6000,
+            "pexelsId": 17625866,
+            "photographer": "Ehsan Haque",
+            "photographerUrl": "https://www.pexels.com/@itsehsanh",
+            "pexelsUrl": "https://www.pexels.com/photo/traffic-jam-on-three-lines-17625866/",
+            "width": 4000
+          },
+          {
+            "alt": "Priştine, Kosova sokak ve seyahat atmosferi",
+            "file": "/images/cities/pristina/pristina-card-02.jpeg",
+            "height": 6720,
+            "pexelsId": 26501999,
+            "photographer": "Medi Rushiti",
+            "photographerUrl": "https://www.pexels.com/@medi-rushiti-1406149882",
+            "pexelsUrl": "https://www.pexels.com/photo/wedding-couple-in-a-forest-26501999/",
+            "width": 4480
+          },
+          {
+            "alt": "Priştine, Kosova sokak ve seyahat atmosferi",
+            "file": "/images/cities/pristina/pristina-card-03.jpeg",
+            "height": 6000,
+            "pexelsId": 17625868,
+            "photographer": "Ehsan Haque",
+            "photographerUrl": "https://www.pexels.com/@itsehsanh",
+            "pexelsUrl": "https://www.pexels.com/photo/cityscape-of-pristina-in-kosovo-17625868/",
+            "width": 4000
+          }
+        ]
+      }
+    },
+    {
+      "city": "Riga",
+      "country": "Letonya",
+      "slug": "riga",
+      "updatedAt": "2026-03-07T22:11:28.149Z",
+      "variants": {
+        "wide": [
+          {
+            "alt": "Riga, Letonya skyline görünümü",
+            "file": "/images/cities/riga/riga-wide-01.jpeg",
+            "height": 4640,
+            "pexelsId": 20265417,
+            "photographer": "Efrem  Efre",
+            "photographerUrl": "https://www.pexels.com/@efrem-efre-2786187",
+            "pexelsUrl": "https://www.pexels.com/photo/bridge-over-frozen-river-in-riga-20265417/",
+            "width": 6960
+          },
+          {
+            "alt": "Riga, Letonya skyline görünümü",
+            "file": "/images/cities/riga/riga-wide-02.jpeg",
+            "height": 4640,
+            "pexelsId": 31478318,
+            "photographer": "Efrem  Efre",
+            "photographerUrl": "https://www.pexels.com/@efrem-efre-2786187",
+            "pexelsUrl": "https://www.pexels.com/photo/riga-tram-on-city-street-with-cars-in-view-31478318/",
+            "width": 6960
+          }
+        ],
+        "card": [
+          {
+            "alt": "Riga, Letonya tarihi sokak atmosferi",
+            "file": "/images/cities/riga/riga-card-01.jpeg",
+            "height": 6960,
+            "pexelsId": 19967658,
+            "photographer": "Efrem  Efre",
+            "photographerUrl": "https://www.pexels.com/@efrem-efre-2786187",
+            "pexelsUrl": "https://www.pexels.com/photo/tenements-in-old-town-of-riga-19967658/",
+            "width": 4640
+          },
+          {
+            "alt": "Riga, Letonya tarihi sokak atmosferi",
+            "file": "/images/cities/riga/riga-card-02.jpeg",
+            "height": 6960,
+            "pexelsId": 19914522,
+            "photographer": "Efrem  Efre",
+            "photographerUrl": "https://www.pexels.com/@efrem-efre-2786187",
+            "pexelsUrl": "https://www.pexels.com/photo/street-with-church-in-riga-19914522/",
+            "width": 4640
+          },
+          {
+            "alt": "Riga, Letonya tarihi sokak atmosferi",
+            "file": "/images/cities/riga/riga-card-03.jpeg",
+            "height": 6960,
+            "pexelsId": 28719712,
+            "photographer": "Efrem  Efre",
+            "photographerUrl": "https://www.pexels.com/@efrem-efre-2786187",
+            "pexelsUrl": "https://www.pexels.com/photo/historic-architecture-in-old-riga-28719712/",
+            "width": 4640
+          }
+        ]
+      }
+    },
+    {
+      "city": "Riyadh",
+      "country": "Suudi Arabistan",
+      "slug": "riyadh",
+      "updatedAt": "2026-03-07T21:00:29.923Z",
+      "variants": {
+        "wide": [
+          {
+            "alt": "Riyadh, Suudi Arabistan skyline görünümü",
+            "file": "/images/cities/riyadh/riyadh-wide-01.jpeg",
+            "height": 4000,
+            "pexelsId": 29859597,
+            "photographer": "Abdulrhman Hmad",
+            "photographerUrl": "https://www.pexels.com/@aburhman187",
+            "pexelsUrl": "https://www.pexels.com/photo/skyline-of-riyadh-with-modern-architecture-29859597/",
+            "width": 6000
+          },
+          {
+            "alt": "Riyadh, Suudi Arabistan skyline görünümü",
+            "file": "/images/cities/riyadh/riyadh-wide-02.jpeg",
+            "height": 4640,
+            "pexelsId": 31849530,
+            "photographer": "Steven Jeffery",
+            "photographerUrl": "https://www.pexels.com/@steven-jeffery-155335861",
+            "pexelsUrl": "https://www.pexels.com/photo/modern-riyadh-skyline-with-iconic-buildings-31849530/",
+            "width": 6960
+          }
+        ],
+        "card": [
+          {
+            "alt": "Riyadh, Suudi Arabistan sokak ve seyahat atmosferi",
+            "file": "/images/cities/riyadh/riyadh-card-01.jpeg",
+            "height": 6176,
+            "pexelsId": 9099364,
+            "photographer": "حمزة رسلان",
+            "photographerUrl": "https://www.pexels.com/@47827920",
+            "pexelsUrl": "https://www.pexels.com/photo/a-gray-concrete-building-9099364/",
+            "width": 4117
+          },
+          {
+            "alt": "Riyadh, Suudi Arabistan sokak ve seyahat atmosferi",
+            "file": "/images/cities/riyadh/riyadh-card-02.jpeg",
+            "height": 6960,
+            "pexelsId": 31849529,
+            "photographer": "Steven Jeffery",
+            "photographerUrl": "https://www.pexels.com/@steven-jeffery-155335861",
+            "pexelsUrl": "https://www.pexels.com/photo/stunning-view-of-kingdom-centre-tower-in-riyadh-31849529/",
+            "width": 4640
+          },
+          {
+            "alt": "Riyadh, Suudi Arabistan sokak ve seyahat atmosferi",
+            "file": "/images/cities/riyadh/riyadh-card-03.jpeg",
+            "height": 5712,
+            "pexelsId": 30320202,
+            "photographer": "Md Amir Umar",
+            "photographerUrl": "https://www.pexels.com/@mdamirumar",
+            "pexelsUrl": "https://www.pexels.com/photo/aerial-view-of-riyadh-city-skyline-in-saudi-arabia-30320202/",
+            "width": 4284
+          }
+        ]
+      }
+    },
+    {
       "city": "Rome",
       "country": "Italy",
       "slug": "rome",
@@ -2851,6 +4525,130 @@
             "photographerUrl": "https://www.pexels.com/@daisatj",
             "pexelsUrl": "https://www.pexels.com/photo/charming-narrow-alleyway-in-rome-italy-32281509/",
             "width": 4000
+          }
+        ]
+      }
+    },
+    {
+      "city": "San Francisco",
+      "country": "Amerika Birleşik Devletleri",
+      "slug": "san-francisco",
+      "updatedAt": "2026-03-07T21:24:48.072Z",
+      "variants": {
+        "wide": [
+          {
+            "alt": "San Francisco, Amerika Birleşik Devletleri skyline görünümü",
+            "file": "/images/cities/san-francisco/san-francisco-wide-01.jpeg",
+            "height": 4000,
+            "pexelsId": 35755630,
+            "photographer": "Clément Proust",
+            "photographerUrl": "https://www.pexels.com/@clement-proust-363898785",
+            "pexelsUrl": "https://www.pexels.com/photo/scenic-san-francisco-bay-with-urban-skyline-35755630/",
+            "width": 6000
+          },
+          {
+            "alt": "San Francisco, Amerika Birleşik Devletleri skyline görünümü",
+            "file": "/images/cities/san-francisco/san-francisco-wide-02.jpeg",
+            "height": 4000,
+            "pexelsId": 13757881,
+            "photographer": "Robert So",
+            "photographerUrl": "https://www.pexels.com/@robertkso",
+            "pexelsUrl": "https://www.pexels.com/photo/woman-sailing-in-boat-with-city-skyline-on-background-13757881/",
+            "width": 6000
+          }
+        ],
+        "card": [
+          {
+            "alt": "San Francisco, Amerika Birleşik Devletleri şehir ve seyahat atmosferi",
+            "file": "/images/cities/san-francisco/san-francisco-card-01.jpeg",
+            "height": 9504,
+            "pexelsId": 32490272,
+            "photographer": "Abhishek  Navlakha",
+            "photographerUrl": "https://www.pexels.com/@navlakha",
+            "pexelsUrl": "https://www.pexels.com/photo/chancellor-hotel-and-san-francisco-urban-scene-32490272/",
+            "width": 6110
+          },
+          {
+            "alt": "San Francisco, Amerika Birleşik Devletleri şehir ve seyahat atmosferi",
+            "file": "/images/cities/san-francisco/san-francisco-card-02.jpeg",
+            "height": 6000,
+            "pexelsId": 12595572,
+            "photographer": "Marcus Queiroga Silva",
+            "photographerUrl": "https://www.pexels.com/@marcus-queiroga-silva-86421404",
+            "pexelsUrl": "https://www.pexels.com/photo/woman-in-fashion-clothes-posing-on-street-12595572/",
+            "width": 4000
+          },
+          {
+            "alt": "San Francisco, Amerika Birleşik Devletleri şehir ve seyahat atmosferi",
+            "file": "/images/cities/san-francisco/san-francisco-card-03.jpeg",
+            "height": 6000,
+            "pexelsId": 35630653,
+            "photographer": "Clément Proust",
+            "photographerUrl": "https://www.pexels.com/@clement-proust-363898785",
+            "pexelsUrl": "https://www.pexels.com/photo/street-view-of-san-francisco-at-dusk-35630653/",
+            "width": 4000
+          }
+        ]
+      }
+    },
+    {
+      "city": "SAO",
+      "country": "",
+      "slug": "sao",
+      "updatedAt": "2026-03-07T22:57:45.559Z",
+      "variants": {
+        "wide": [
+          {
+            "alt": "SAO,  skyline görünümü",
+            "file": "/images/cities/sao/sao-wide-01.jpeg",
+            "height": 4480,
+            "pexelsId": 1482777,
+            "photographer": "Matheus Bertelli",
+            "photographerUrl": "https://www.pexels.com/@bertellifotografia",
+            "pexelsUrl": "https://www.pexels.com/photo/scenic-view-of-city-during-sunset-1482777/",
+            "width": 6720
+          },
+          {
+            "alt": "SAO,  skyline görünümü",
+            "file": "/images/cities/sao/sao-wide-02.jpeg",
+            "height": 4000,
+            "pexelsId": 2147287,
+            "photographer": "Matheus Natan",
+            "photographerUrl": "https://www.pexels.com/@matheusnatan",
+            "pexelsUrl": "https://www.pexels.com/photo/high-rise-buildings-at-nighttime-2147287/",
+            "width": 6000
+          }
+        ],
+        "card": [
+          {
+            "alt": "SAO,  şehir ve seyahat atmosferi",
+            "file": "/images/cities/sao/sao-card-01.jpeg",
+            "height": 6240,
+            "pexelsId": 36390228,
+            "photographer": "Cristiano Junior",
+            "photographerUrl": "https://www.pexels.com/@cristianojr9",
+            "pexelsUrl": "https://www.pexels.com/photo/man-walking-past-historic-brick-building-archway-36390228/",
+            "width": 4160
+          },
+          {
+            "alt": "SAO,  şehir ve seyahat atmosferi",
+            "file": "/images/cities/sao/sao-card-02.jpeg",
+            "height": 6000,
+            "pexelsId": 35824211,
+            "photographer": "Victor  Tolentino",
+            "photographerUrl": "https://www.pexels.com/@victor-tolentino-2159081584",
+            "pexelsUrl": "https://www.pexels.com/photo/street-portrait-in-vibrant-sao-paulo-neighborhood-35824211/",
+            "width": 4000
+          },
+          {
+            "alt": "SAO,  şehir ve seyahat atmosferi",
+            "file": "/images/cities/sao/sao-card-03.jpeg",
+            "height": 7008,
+            "pexelsId": 32497732,
+            "photographer": "Emanuel Pedro",
+            "photographerUrl": "https://www.pexels.com/@emanuel-pedro-1266938328",
+            "pexelsUrl": "https://www.pexels.com/photo/street-photographer-at-work-in-sao-paulo-32497732/",
+            "width": 4672
           }
         ]
       }
@@ -3228,6 +5026,68 @@
       }
     },
     {
+      "city": "Stockholm",
+      "country": "İsveç",
+      "slug": "stockholm",
+      "updatedAt": "2026-03-07T21:00:35.070Z",
+      "variants": {
+        "wide": [
+          {
+            "alt": "Stockholm, İsveç su kıyısı şehir görünümü",
+            "file": "/images/cities/stockholm/stockholm-wide-01.jpeg",
+            "height": 4032,
+            "pexelsId": 31952490,
+            "photographer": "Ritvars Garoza",
+            "photographerUrl": "https://www.pexels.com/@ritvars-garoza-38058916",
+            "pexelsUrl": "https://www.pexels.com/photo/scenic-view-of-stockholm-s-gamla-stan-31952490/",
+            "width": 6048
+          },
+          {
+            "alt": "Stockholm, İsveç su kıyısı şehir görünümü",
+            "file": "/images/cities/stockholm/stockholm-wide-02.jpeg",
+            "height": 4008,
+            "pexelsId": 30158443,
+            "photographer": "Jakob Stöberl",
+            "photographerUrl": "https://www.pexels.com/@jakob-stoberl-707733482",
+            "pexelsUrl": "https://www.pexels.com/photo/scenic-view-of-stockholm-skyline-at-daytime-30158443/",
+            "width": 6016
+          }
+        ],
+        "card": [
+          {
+            "alt": "Stockholm, İsveç sokak ve seyahat atmosferi",
+            "file": "/images/cities/stockholm/stockholm-card-01.jpeg",
+            "height": 6000,
+            "pexelsId": 32940682,
+            "photographer": "Jess Chen",
+            "photographerUrl": "https://www.pexels.com/@jesschen",
+            "pexelsUrl": "https://www.pexels.com/photo/charming-square-in-gamla-stan-stockholm-32940682/",
+            "width": 4000
+          },
+          {
+            "alt": "Stockholm, İsveç sokak ve seyahat atmosferi",
+            "file": "/images/cities/stockholm/stockholm-card-02.jpeg",
+            "height": 6000,
+            "pexelsId": 30753537,
+            "photographer": "Paulo Veloso",
+            "photographerUrl": "https://www.pexels.com/@paulo-veloso-724211738",
+            "pexelsUrl": "https://www.pexels.com/photo/charming-old-town-street-in-stockholm-sweden-30753537/",
+            "width": 4000
+          },
+          {
+            "alt": "Stockholm, İsveç sokak ve seyahat atmosferi",
+            "file": "/images/cities/stockholm/stockholm-card-03.jpeg",
+            "height": 8192,
+            "pexelsId": 6904528,
+            "photographer": "Aleks Magnusson",
+            "photographerUrl": "https://www.pexels.com/@aleksmagnusson",
+            "pexelsUrl": "https://www.pexels.com/photo/a-silhouette-of-people-standing-on-the-street-6904528/",
+            "width": 5461
+          }
+        ]
+      }
+    },
+    {
       "city": "Tbilisi",
       "country": "Georgia",
       "slug": "tbilisi",
@@ -3538,6 +5398,130 @@
       }
     },
     {
+      "city": "Trabzon",
+      "country": "Türkiye",
+      "slug": "trabzon",
+      "updatedAt": "2026-03-07T21:32:49.455Z",
+      "variants": {
+        "wide": [
+          {
+            "alt": "Trabzon, Türkiye skyline görünümü",
+            "file": "/images/cities/trabzon/trabzon-wide-01.jpeg",
+            "height": 4640,
+            "pexelsId": 8424996,
+            "photographer": "Samer Daboul",
+            "photographerUrl": "https://www.pexels.com/@samerdaboul",
+            "pexelsUrl": "https://www.pexels.com/photo/decorative-facade-of-temple-8424996/",
+            "width": 6960
+          },
+          {
+            "alt": "Trabzon, Türkiye skyline görünümü",
+            "file": "/images/cities/trabzon/trabzon-wide-02.jpeg",
+            "height": 4000,
+            "pexelsId": 35548927,
+            "photographer": "Adem Percem",
+            "photographerUrl": "https://www.pexels.com/@adempercem",
+            "pexelsUrl": "https://www.pexels.com/photo/historic-sumela-monastery-nestled-in-cliffs-35548927/",
+            "width": 6016
+          }
+        ],
+        "card": [
+          {
+            "alt": "Trabzon, Türkiye şehir ve seyahat atmosferi",
+            "file": "/images/cities/trabzon/trabzon-card-01.jpeg",
+            "height": 6960,
+            "pexelsId": 8296944,
+            "photographer": "Samer Daboul",
+            "photographerUrl": "https://www.pexels.com/@samerdaboul",
+            "pexelsUrl": "https://www.pexels.com/photo/gray-concrete-building-under-the-blue-sky-8296944/",
+            "width": 4640
+          },
+          {
+            "alt": "Trabzon, Türkiye şehir ve seyahat atmosferi",
+            "file": "/images/cities/trabzon/trabzon-card-02.jpeg",
+            "height": 6000,
+            "pexelsId": 35689405,
+            "photographer": "İsmail Altın",
+            "photographerUrl": "https://www.pexels.com/@i-smail-altin-1722033",
+            "pexelsUrl": "https://www.pexels.com/photo/ataturk-statue-in-trabzon-park-turkiye-35689405/",
+            "width": 4000
+          },
+          {
+            "alt": "Trabzon, Türkiye şehir ve seyahat atmosferi",
+            "file": "/images/cities/trabzon/trabzon-card-03.jpeg",
+            "height": 6240,
+            "pexelsId": 36048921,
+            "photographer": "Tuğba Kuyoğlu",
+            "photographerUrl": "https://www.pexels.com/@tugbakuyoglu",
+            "pexelsUrl": "https://www.pexels.com/photo/historical-clock-tower-in-trabzon-turkiye-36048921/",
+            "width": 4160
+          }
+        ]
+      }
+    },
+    {
+      "city": "Uralsk",
+      "country": "Kazakistan",
+      "slug": "uralsk",
+      "updatedAt": "2026-03-07T22:57:49.571Z",
+      "variants": {
+        "wide": [
+          {
+            "alt": "Uralsk, Kazakistan skyline görünümü",
+            "file": "/images/cities/uralsk/uralsk-wide-01.jpeg",
+            "height": 4000,
+            "pexelsId": 9410009,
+            "photographer": "Владимир Николаевич",
+            "photographerUrl": "https://www.pexels.com/@94973479",
+            "pexelsUrl": "https://www.pexels.com/photo/city-skyline-during-night-time-9410009/",
+            "width": 6000
+          },
+          {
+            "alt": "Uralsk, Kazakistan skyline görünümü",
+            "file": "/images/cities/uralsk/uralsk-wide-02.jpeg",
+            "height": 4160,
+            "pexelsId": 35720257,
+            "photographer": "Echo Zhang",
+            "photographerUrl": "https://www.pexels.com/@echo-zhang-1517320219",
+            "pexelsUrl": "https://www.pexels.com/photo/stunning-cityscape-silhouette-at-sunrise-in-china-35720257/",
+            "width": 6240
+          }
+        ],
+        "card": [
+          {
+            "alt": "Uralsk, Kazakistan sokak ve seyahat atmosferi",
+            "file": "/images/cities/uralsk/uralsk-card-01.jpeg",
+            "height": 6000,
+            "pexelsId": 13412718,
+            "photographer": "che YU",
+            "photographerUrl": "https://www.pexels.com/@che-yu-297995520",
+            "pexelsUrl": "https://www.pexels.com/photo/traffic-jam-on-a-city-13412718/",
+            "width": 4000
+          },
+          {
+            "alt": "Uralsk, Kazakistan sokak ve seyahat atmosferi",
+            "file": "/images/cities/uralsk/uralsk-card-02.jpeg",
+            "height": 6000,
+            "pexelsId": 13412726,
+            "photographer": "che YU",
+            "photographerUrl": "https://www.pexels.com/@che-yu-297995520",
+            "pexelsUrl": "https://www.pexels.com/photo/stores-and-signages-in-an-alley-13412726/",
+            "width": 4000
+          },
+          {
+            "alt": "Uralsk, Kazakistan sokak ve seyahat atmosferi",
+            "file": "/images/cities/uralsk/uralsk-card-03.jpeg",
+            "height": 6000,
+            "pexelsId": 13412721,
+            "photographer": "che YU",
+            "photographerUrl": "https://www.pexels.com/@che-yu-297995520",
+            "pexelsUrl": "https://www.pexels.com/photo/shallow-focus-photo-of-a-person-s-hand-wearing-wristwatch-13412721/",
+            "width": 4000
+          }
+        ]
+      }
+    },
+    {
       "city": "Valencia",
       "country": "Spain",
       "slug": "valencia",
@@ -3595,6 +5579,130 @@
             "photographerUrl": "https://www.pexels.com/@joaquin-carfagna-3131171",
             "pexelsUrl": "https://www.pexels.com/photo/buildings-walls-around-narrow-street-17573943/",
             "width": 4160
+          }
+        ]
+      }
+    },
+    {
+      "city": "Valletta",
+      "country": "Malta",
+      "slug": "valletta",
+      "updatedAt": "2026-03-07T21:00:38.601Z",
+      "variants": {
+        "wide": [
+          {
+            "alt": "Valletta, Malta skyline görünümü",
+            "file": "/images/cities/valletta/valletta-wide-01.jpeg",
+            "height": 4640,
+            "pexelsId": 17712469,
+            "photographer": "Efrem  Efre",
+            "photographerUrl": "https://www.pexels.com/@efrem-efre-2786187",
+            "pexelsUrl": "https://www.pexels.com/photo/boat-passing-by-the-ms-marina-cruise-ship-moored-to-the-quay-17712469/",
+            "width": 6960
+          },
+          {
+            "alt": "Valletta, Malta skyline görünümü",
+            "file": "/images/cities/valletta/valletta-wide-02.jpeg",
+            "height": 4640,
+            "pexelsId": 17404652,
+            "photographer": "Efrem  Efre",
+            "photographerUrl": "https://www.pexels.com/@efrem-efre-2786187",
+            "pexelsUrl": "https://www.pexels.com/photo/panorama-of-a-street-in-valetta-with-basilica-of-our-lady-of-mount-carmel-17404652/",
+            "width": 6960
+          }
+        ],
+        "card": [
+          {
+            "alt": "Valletta, Malta tarihi sokak atmosferi",
+            "file": "/images/cities/valletta/valletta-card-01.jpeg",
+            "height": 7008,
+            "pexelsId": 33362887,
+            "photographer": "Gonzalo Mendiola",
+            "photographerUrl": "https://www.pexels.com/@gonzalo-mendiola-95842233",
+            "pexelsUrl": "https://www.pexels.com/photo/historic-maltese-balcony-architecture-in-valletta-33362887/",
+            "width": 4672
+          },
+          {
+            "alt": "Valletta, Malta tarihi sokak atmosferi",
+            "file": "/images/cities/valletta/valletta-card-02.jpeg",
+            "height": 6960,
+            "pexelsId": 17247165,
+            "photographer": "Efrem  Efre",
+            "photographerUrl": "https://www.pexels.com/@efrem-efre-2786187",
+            "pexelsUrl": "https://www.pexels.com/photo/angel-statue-by-building-wall-17247165/",
+            "width": 4640
+          },
+          {
+            "alt": "Valletta, Malta tarihi sokak atmosferi",
+            "file": "/images/cities/valletta/valletta-card-03.jpeg",
+            "height": 9504,
+            "pexelsId": 35729113,
+            "photographer": "Tobi &Chris",
+            "photographerUrl": "https://www.pexels.com/@tobiandchris",
+            "pexelsUrl": "https://www.pexels.com/photo/cruise-ship-in-valletta-harbor-at-twilight-35729113/",
+            "width": 6336
+          }
+        ]
+      }
+    },
+    {
+      "city": "Vancouver",
+      "country": "Kanada",
+      "slug": "vancouver",
+      "updatedAt": "2026-03-07T22:57:50.552Z",
+      "variants": {
+        "wide": [
+          {
+            "alt": "Vancouver, Kanada skyline görünümü",
+            "file": "/images/cities/vancouver/vancouver-wide-01.jpeg",
+            "height": 4000,
+            "pexelsId": 4120126,
+            "photographer": "Nattipat Vesvarute",
+            "photographerUrl": "https://www.pexels.com/@nattipat-vesvarute-2233071",
+            "pexelsUrl": "https://www.pexels.com/photo/vancouver-city-from-afar-4120126/",
+            "width": 6000
+          },
+          {
+            "alt": "Vancouver, Kanada skyline görünümü",
+            "file": "/images/cities/vancouver/vancouver-wide-02.jpeg",
+            "height": 4024,
+            "pexelsId": 11568241,
+            "photographer": "Maximilian Ruther",
+            "photographerUrl": "https://www.pexels.com/@maximilian-ruther-199439233",
+            "pexelsUrl": "https://www.pexels.com/photo/city-buildings-during-night-time-11568241/",
+            "width": 6048
+          }
+        ],
+        "card": [
+          {
+            "alt": "Vancouver, Kanada şehir ve seyahat atmosferi",
+            "file": "/images/cities/vancouver/vancouver-card-01.jpeg",
+            "height": 6048,
+            "pexelsId": 18784844,
+            "photographer": "Victor Lucas",
+            "photographerUrl": "https://www.pexels.com/@victorlucss",
+            "pexelsUrl": "https://www.pexels.com/photo/sailboats-in-marina-of-costal-city-18784844/",
+            "width": 4838
+          },
+          {
+            "alt": "Vancouver, Kanada şehir ve seyahat atmosferi",
+            "file": "/images/cities/vancouver/vancouver-card-02.jpeg",
+            "height": 6048,
+            "pexelsId": 11568242,
+            "photographer": "Maximilian Ruther",
+            "photographerUrl": "https://www.pexels.com/@maximilian-ruther-199439233",
+            "pexelsUrl": "https://www.pexels.com/photo/brown-concrete-building-near-body-of-water-during-night-time-11568242/",
+            "width": 4024
+          },
+          {
+            "alt": "Vancouver, Kanada şehir ve seyahat atmosferi",
+            "file": "/images/cities/vancouver/vancouver-card-03.jpeg",
+            "height": 6146,
+            "pexelsId": 20386767,
+            "photographer": "Luke Miller",
+            "photographerUrl": "https://www.pexels.com/@bylukemiller",
+            "pexelsUrl": "https://www.pexels.com/photo/over-clouds-view-of-fraser-river-crossing-vancouver-city-in-canada-20386767/",
+            "width": 4097
           }
         ]
       }
@@ -3843,6 +5951,68 @@
             "photographerUrl": "https://www.pexels.com/@vladimirsrajber",
             "pexelsUrl": "https://www.pexels.com/photo/zagreb-funicular-and-lotrscak-tower-in-winter-29789552/",
             "width": 5584
+          }
+        ]
+      }
+    },
+    {
+      "city": "Zurich",
+      "country": "İsviçre",
+      "slug": "zurich",
+      "updatedAt": "2026-03-07T21:24:56.165Z",
+      "variants": {
+        "wide": [
+          {
+            "alt": "Zurich, İsviçre skyline görünümü",
+            "file": "/images/cities/zurich/zurich-wide-01.jpeg",
+            "height": 4000,
+            "pexelsId": 19239877,
+            "photographer": "Ömer Gülen",
+            "photographerUrl": "https://www.pexels.com/@omergulen",
+            "pexelsUrl": "https://www.pexels.com/photo/townhouses-and-a-bridge-19239877/",
+            "width": 6000
+          },
+          {
+            "alt": "Zurich, İsviçre skyline görünümü",
+            "file": "/images/cities/zurich/zurich-wide-02.jpeg",
+            "height": 5473,
+            "pexelsId": 35599436,
+            "photographer": "Elijah Cobb",
+            "photographerUrl": "https://www.pexels.com/@elijahjcobb",
+            "pexelsUrl": "https://www.pexels.com/photo/zurich-waterfront-architecture-at-twilight-35599436/",
+            "width": 8209
+          }
+        ],
+        "card": [
+          {
+            "alt": "Zurich, İsviçre tarihi sokak atmosferi",
+            "file": "/images/cities/zurich/zurich-card-01.jpeg",
+            "height": 6192,
+            "pexelsId": 34855491,
+            "photographer": "Diogo Digital Art",
+            "photographerUrl": "https://www.pexels.com/@diogo-digital-art-52024063",
+            "pexelsUrl": "https://www.pexels.com/photo/charming-zurich-street-with-outdoor-cafe-seating-34855491/",
+            "width": 4128
+          },
+          {
+            "alt": "Zurich, İsviçre tarihi sokak atmosferi",
+            "file": "/images/cities/zurich/zurich-card-02.jpeg",
+            "height": 6192,
+            "pexelsId": 32561841,
+            "photographer": "Paolo Bici",
+            "photographerUrl": "https://www.pexels.com/@paolobici",
+            "pexelsUrl": "https://www.pexels.com/photo/charming-zurich-city-street-with-historic-architecture-32561841/",
+            "width": 4128
+          },
+          {
+            "alt": "Zurich, İsviçre tarihi sokak atmosferi",
+            "file": "/images/cities/zurich/zurich-card-03.jpeg",
+            "height": 8256,
+            "pexelsId": 35599427,
+            "photographer": "Elijah Cobb",
+            "photographerUrl": "https://www.pexels.com/@elijahjcobb",
+            "pexelsUrl": "https://www.pexels.com/photo/st-peter-s-church-tower-in-zurich-old-town-35599427/",
+            "width": 5504
           }
         ]
       }

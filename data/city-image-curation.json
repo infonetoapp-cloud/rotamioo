@@ -1,0 +1,204 @@
+{
+  "images": {
+    "/images/cities/abu-dhabi/abu-dhabi-card-03.jpeg": {
+      "blacklisted": true,
+      "note": "Çöl sahnesi şehir kartı için fazla alakasız."
+    },
+    "/images/cities/ankara/ankara-card-03.jpeg": {
+      "blacklisted": true,
+      "note": "Yol kenarı koltuk sahnesi şehir görseli değil."
+    },
+    "/images/cities/cluj-napoca/cluj-napoca-wide-02.jpeg": {
+      "blacklisted": true,
+      "note": "Kupaya yakın plan; şehir bağlamı yok."
+    },
+    "/images/cities/dammam/dammam-card-02.jpeg": {
+      "blacklisted": true,
+      "note": "Kedi ve araba sahnesi şehir görseli değil."
+    },
+    "/images/cities/kayseri/kayseri-wide-01.jpeg": {
+      "blacklisted": true,
+      "note": "Atlı silüet şehir bağlamını taşımıyor."
+    },
+    "/images/cities/konya/konya-wide-01.jpeg": {
+      "blacklisted": true,
+      "note": "Ankara camisi ile yanlış şehir eşleşmesi."
+    },
+    "/images/cities/kuala-lumpur/kuala-lumpur-wide-02.jpeg": {
+      "blacklisted": true,
+      "note": "Bali heykeli; şehir eşleşmesi yanlış."
+    },
+    "/images/cities/kutaisi/kutaisi-wide-01.jpeg": {
+      "blacklisted": true,
+      "note": "Bitki yakın planı şehir görseli değil."
+    },
+    "/images/cities/newark/newark-wide-01.jpeg": {
+      "blacklisted": true,
+      "note": "Alet yakın planı şehir görseli değil."
+    },
+    "/images/cities/newark/newark-wide-02.jpeg": {
+      "blacklisted": true,
+      "note": "Alet yakın planı şehir görseli değil."
+    },
+    "/images/cities/istanbul/istanbul-wide-01.jpeg": {
+      "preferred": true,
+      "note": "Kritik ?ehir i?in sabitlenen premium se?im."
+    },
+    "/images/cities/istanbul/istanbul-card-02.jpeg": {
+      "preferred": true,
+      "note": "Kritik ?ehir i?in sabitlenen premium se?im."
+    },
+    "/images/cities/paris/paris-wide-01.jpeg": {
+      "preferred": true,
+      "note": "Kritik ?ehir i?in sabitlenen premium se?im."
+    },
+    "/images/cities/paris/paris-card-02.jpeg": {
+      "preferred": true,
+      "note": "Kritik ?ehir i?in sabitlenen premium se?im."
+    },
+    "/images/cities/london/london-wide-01.jpeg": {
+      "preferred": true,
+      "note": "Kritik ?ehir i?in sabitlenen premium se?im."
+    },
+    "/images/cities/london/london-card-02.jpeg": {
+      "preferred": true,
+      "note": "Kritik ?ehir i?in sabitlenen premium se?im."
+    },
+    "/images/cities/rome/rome-wide-02.jpeg": {
+      "preferred": true,
+      "note": "Kritik ?ehir i?in sabitlenen premium se?im."
+    },
+    "/images/cities/rome/rome-card-02.jpeg": {
+      "preferred": true,
+      "note": "Kritik ?ehir i?in sabitlenen premium se?im."
+    },
+    "/images/cities/antalya/antalya-wide-01.jpeg": {
+      "preferred": true,
+      "note": "Kritik ?ehir i?in sabitlenen premium se?im."
+    },
+    "/images/cities/antalya/antalya-card-02.jpeg": {
+      "preferred": true,
+      "note": "Kritik ?ehir i?in sabitlenen premium se?im."
+    },
+    "/images/cities/tbilisi/tbilisi-wide-01.jpeg": {
+      "preferred": true,
+      "note": "Kritik ?ehir i?in sabitlenen premium se?im."
+    },
+    "/images/cities/tbilisi/tbilisi-card-03.jpeg": {
+      "preferred": true,
+      "note": "Kritik ?ehir i?in sabitlenen premium se?im."
+    },
+    "/images/cities/dubai/dubai-wide-01.jpeg": {
+      "preferred": true,
+      "note": "Kritik ?ehir i?in sabitlenen premium se?im."
+    },
+    "/images/cities/dubai/dubai-card-02.jpeg": {
+      "preferred": true,
+      "note": "Kritik ?ehir i?in sabitlenen premium se?im."
+    },
+    "/images/cities/bangkok/bangkok-wide-01.jpeg": {
+      "preferred": true,
+      "note": "Kritik ?ehir i?in sabitlenen premium se?im."
+    },
+    "/images/cities/bangkok/bangkok-card-03.jpeg": {
+      "preferred": true,
+      "note": "Kritik ?ehir i?in sabitlenen premium se?im."
+    },
+    "/images/cities/new-york/new-york-wide-01.jpeg": {
+      "preferred": true,
+      "note": "Kritik ?ehir i?in sabitlenen premium se?im."
+    },
+    "/images/cities/new-york/new-york-card-01.jpeg": {
+      "preferred": true,
+      "note": "Kritik ?ehir i?in sabitlenen premium se?im."
+    },
+    "/images/cities/barcelona/barcelona-wide-02.jpeg": {
+      "preferred": true,
+      "note": "Kritik ?ehir i?in sabitlenen premium se?im."
+    },
+    "/images/cities/barcelona/barcelona-card-01.jpeg": {
+      "preferred": true,
+      "note": "Kritik ?ehir i?in sabitlenen premium se?im."
+    },
+    "/images/cities/athens/athens-wide-01.jpeg": {
+      "preferred": true,
+      "note": "Kritik ?ehir i?in sabitlenen premium se?im."
+    },
+    "/images/cities/athens/athens-card-02.jpeg": {
+      "preferred": true,
+      "note": "Kritik ?ehir i?in sabitlenen premium se?im."
+    },
+    "/images/cities/lisbon/lisbon-wide-02.jpeg": {
+      "preferred": true,
+      "note": "Kritik ?ehir i?in sabitlenen premium se?im."
+    },
+    "/images/cities/lisbon/lisbon-card-01.jpeg": {
+      "preferred": true,
+      "note": "Kritik ?ehir i?in sabitlenen premium se?im."
+    },
+    "/images/cities/amsterdam/amsterdam-wide-01.jpeg": {
+      "preferred": true,
+      "note": "Kritik ?ehir i?in sabitlenen premium se?im."
+    },
+    "/images/cities/amsterdam/amsterdam-card-02.jpeg": {
+      "preferred": true,
+      "note": "Kritik ?ehir i?in sabitlenen premium se?im."
+    },
+    "/images/cities/venice/venice-wide-02.jpeg": {
+      "preferred": true,
+      "note": "Kritik ?ehir i?in sabitlenen premium se?im."
+    },
+    "/images/cities/venice/venice-card-02.jpeg": {
+      "preferred": true,
+      "note": "Kritik ?ehir i?in sabitlenen premium se?im."
+    },
+    "/images/cities/sarajevo/sarajevo-wide-02.jpeg": {
+      "preferred": true,
+      "note": "Kritik ?ehir i?in sabitlenen premium se?im."
+    },
+    "/images/cities/sarajevo/sarajevo-card-01.jpeg": {
+      "preferred": true,
+      "note": "Kritik ?ehir i?in sabitlenen premium se?im."
+    },
+    "/images/cities/nicosia/nicosia-card-01.jpeg": {
+      "preferred": true,
+      "note": "Kritik ?ehir i?in sabitlenen premium se?im."
+    },
+    "/images/cities/nicosia/nicosia-card-02.jpeg": {
+      "preferred": true,
+      "note": "Kritik ?ehir i?in sabitlenen premium se?im."
+    },
+    "/images/cities/skopje/skopje-wide-02.jpeg": {
+      "preferred": true,
+      "note": "Kritik ?ehir i?in sabitlenen premium se?im."
+    },
+    "/images/cities/skopje/skopje-card-02.jpeg": {
+      "preferred": true,
+      "note": "Kritik ?ehir i?in sabitlenen premium se?im."
+    },
+    "/images/cities/belgrade/belgrade-wide-02.jpeg": {
+      "preferred": true,
+      "note": "Kritik ?ehir i?in sabitlenen premium se?im."
+    },
+    "/images/cities/belgrade/belgrade-card-03.jpeg": {
+      "preferred": true,
+      "note": "Kritik ?ehir i?in sabitlenen premium se?im."
+    },
+    "/images/cities/milan/milan-wide-01.jpeg": {
+      "preferred": true,
+      "note": "Kritik ?ehir i?in sabitlenen premium se?im."
+    },
+    "/images/cities/milan/milan-card-02.jpeg": {
+      "preferred": true,
+      "note": "Kritik ?ehir i?in sabitlenen premium se?im."
+    },
+    "/images/cities/prague/prague-wide-02.jpeg": {
+      "preferred": true,
+      "note": "Kritik ?ehir i?in sabitlenen premium se?im."
+    },
+    "/images/cities/prague/prague-card-03.jpeg": {
+      "preferred": true,
+      "note": "Kritik ?ehir i?in sabitlenen premium se?im."
+    }
+  }
+}

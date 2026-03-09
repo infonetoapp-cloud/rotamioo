@@ -1,10 +1,13 @@
-@import "tailwindcss";
+﻿@import "tailwindcss";
 
 :root {
   --background: #f5f2ea;
+  --surface: #faf7f2;
+  --card-surface: #fdfbf7;
   --foreground: #14202b;
   --ink: #14202b;
   --petrol: #0e5a61;
+  --brand-accent: #b5623b;
   --sand: #f5ebdc;
   --sand-light: #fcfaf5;
   --line: rgba(20, 32, 43, 0.09);
@@ -13,6 +16,9 @@
   --signal-orange: #ff6b35;
   --route-green: #2fa36b;
   --mint: #bdf3d0;
+  --font-sans: "Aptos", "Segoe UI", "Helvetica Neue", Arial, sans-serif;
+  --font-display: "Iowan Old Style", "Palatino Linotype", "Book Antiqua", Georgia, serif;
+  --font-mono: "IBM Plex Mono", "SFMono-Regular", Consolas, "Liberation Mono", monospace;
 }
 
 @theme inline {
@@ -37,7 +43,7 @@ body {
     radial-gradient(circle at 82% 8%, rgba(14, 90, 97, 0.08), transparent 18%),
     linear-gradient(180deg, #fbfaf7 0%, #f3f0e8 55%, #ece9e1 100%);
   color: var(--foreground);
-  font-family: var(--font-sans), sans-serif;
+  font-family: var(--font-sans);
 }
 
 body::before {
@@ -58,11 +64,11 @@ body::before {
 }
 
 .font-display {
-  font-family: var(--font-display), serif;
+  font-family: var(--font-display);
 }
 
 .font-mono {
-  font-family: var(--font-mono), monospace;
+  font-family: var(--font-mono);
 }
 
 .scrollbar-none {

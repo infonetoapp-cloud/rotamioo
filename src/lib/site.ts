@@ -1,3 +1,5 @@
+import { defaultLocale, localeMeta } from "@/lib/i18n";
+
 function resolveSiteUrl() {
   const rawValue =
     process.env.NEXT_PUBLIC_SITE_URL ||
@@ -34,7 +36,7 @@ export const siteConfig = {
   title: "Rotamio | Ucuzlayan Rotaları Yakalayan Seyahat Radarı",
   description:
     "Rotamio, Travelpayouts verisini ve kendi fiyat store'unu birlikte okuyarak gerçekten ucuzlayan rotaları keşfe dönüştüren yeni nesil bir seyahat fırsatı platformudur.",
-  locale: "tr_TR",
+  locale: localeMeta[defaultLocale].ogLocale,
   keywords: [
     "ucuz uçak bileti",
     "fırsat rotası",

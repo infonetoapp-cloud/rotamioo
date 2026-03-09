@@ -1,10 +1,26 @@
 import { readdir } from "node:fs/promises";
 import path from "node:path";
-import { ensureCloudflareVars, projectRoot, runWrangler } from "./lib/cloudflare-wrangler.mjs";
+import {
+  ensureCloudflareVars,
+  projectRoot,
+  runWrangler,
+} from "./lib/cloudflare-wrangler.mjs";
 
 const bucketName = process.env.R2_BUCKET_NAME?.trim() || "rotamio-images";
 const publicRoot = path.join(projectRoot, "public");
 const imagesRoot = path.join(publicRoot, "images");
+const args = Object.fromEntries(
+  process.argv.slice(2).map((item) => {
+    const [key, value = "true"] = item.replace(/^--/, "").split("=");
+    return [key, value];
+  }),
+);
+const selectedPaths = new Set(
+  (args.paths ?? "")
+    .split(",")
+    .map((item) => item.trim().replace(/^\/+/, "").replaceAll("\\", "/"))
+    .filter(Boolean),
+);
 
 ensureCloudflareVars(["R2_BUCKET_NAME"]);
 
@@ -41,7 +57,10 @@ function toPublicKey(filePath) {
 }
 
 function detectContentType(filePath) {
-  return contentTypes[path.extname(filePath).toLowerCase()] || "application/octet-stream";
+  return (
+    contentTypes[path.extname(filePath).toLowerCase()] ||
+    "application/octet-stream"
+  );
 }
 
 function detectCacheControl(filePath) {
@@ -54,14 +73,23 @@ function detectCacheControl(filePath) {
 
 try {
   const files = await collectFiles(imagesRoot);
+  const filteredFiles = selectedPaths.size
+    ? files.filter((filePath) => {
+        const key = toPublicKey(filePath);
 
-  if (!files.length) {
+        return [...selectedPaths].some(
+          (target) => key === target || key.startsWith(`${target}/`),
+        );
+      })
+    : files;
+
+  if (!filteredFiles.length) {
     throw new Error("Yüklenecek görsel bulunamadı.");
   }
 
   let uploaded = 0;
 
-  for (const filePath of files) {
+  for (const filePath of filteredFiles) {
     const key = toPublicKey(filePath);
 
     runWrangler([

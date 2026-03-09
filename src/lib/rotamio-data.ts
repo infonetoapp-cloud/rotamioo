@@ -820,7 +820,7 @@ async function loadRoutePageDataFromDatabase(origin: string, destination: string
 export async function getHomepageData(origin = "IST") {
   try {
     return await getOrSetCache(
-      `rotamio:v3:homepage:${origin}:tr:try`,
+      `rotamio:v6:homepage:${origin}:tr:try`,
       HOME_CACHE_TTL,
       async () =>
         (await loadHomepageDataFromDatabase(origin)) ??
@@ -834,7 +834,7 @@ export async function getHomepageData(origin = "IST") {
 export async function getRoutePageData(origin: string, destination: string) {
   try {
     return await getOrSetCache(
-      `rotamio:v4:route:${origin}:${destination}:tr:try`,
+      `rotamio:v7:route:${origin}:${destination}:tr:try`,
       ROUTE_CACHE_TTL,
       async () =>
         (await loadRoutePageDataFromDatabase(origin, destination)) ??
